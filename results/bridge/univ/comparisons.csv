@@ -1,0 +1,3 @@
+setting,dataset,model,n,left,right,pairs,missing,wins,mean,lo,hi,raw_p,holm_p,decision
+standard,CIFAR-10,M2,5000,original,base,18,0,6,-1.4366666666666668,-2.8531568674536545,-0.02017646587967814,0.09375,1.0,低下
+standard,CIFAR-10,M2,5000,F,base,18,0,16,1.8572222222222223,0.8590588833746129,2.8553855610698315,0.03125,1.0,上昇

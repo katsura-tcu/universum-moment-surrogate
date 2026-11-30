@@ -1,0 +1,12 @@
+/data/
+/figures/
+/outputs/
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.npz
+*.npy
+.cache/
+.pytest_cache/

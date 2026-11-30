@@ -1,0 +1,92 @@
+{
+  "supplement": {
+    "plan": {
+      "family": "center_spread_1000",
+      "formula": "F2c",
+      "n": 1000,
+      "draws": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "seeds": [
+        1,
+        2
+      ],
+      "moments": {
+        "M": "training-image pixel means; pooled population variance times I",
+        "S": "constant pooled pixel mean; diagonal of population pixel variances"
+      },
+      "reference": "Original spread_only:G/P formula endpoints and matched pixsweep plain endpoints. Keep both output and hidden parts of the selected term. Same original digit steps, initialization, schedule and lr; train each of the four added cells from its initializer.",
+      "cells": [
+        [
+          "M",
+          "spread_only"
+        ],
+        [
+          "M",
+          "pos_only"
+        ],
+        [
+          "S",
+          "spread_only"
+        ],
+        [
+          "S",
+          "pos_only"
+        ]
+      ],
+      "comparisons": [
+        [
+          "spread_only:M",
+          "spread_only:G",
+          ">0"
+        ],
+        [
+          "spread_only:S",
+          "spread_only:G",
+          "equivalent"
+        ],
+        [
+          "spread_only:P",
+          "spread_only:M",
+          "open"
+        ],
+        [
+          "spread_only:P",
+          "spread_only:S",
+          "open"
+        ],
+        [
+          "pos_only:M",
+          "plain",
+          "open"
+        ],
+        [
+          "pos_only:S",
+          "plain",
+          "open"
+        ]
+      ],
+      "inference": "Same paired final endpoint, 95% t interval on 20 draw means; exact two-sided sign flips with ties; Holm across these six contrasts only. Direction requires p_Holm < 0.05 and interval excluding zero. Equivalence: strict CI inside +/-0.2 pp."
+    },
+    "status": "additional prospective family after original study"
+  }
+}

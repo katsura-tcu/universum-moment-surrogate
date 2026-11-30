@@ -1,0 +1,30 @@
+{
+  "predictions": [
+    "W-F > 0 in each standard B3 cell",
+    "CIFAR-10/M2/5000: W-base > 0",
+    "Higher between-class trace fraction predicts a more negative F-base gain at matched model/size",
+    "Flatter mean/SD maps: P closer to original; compare input KL and P-original paired changes",
+    "Feature T_pos, T_cov, midpoint, between_span each has negative pooled rank correlation with gain"
+  ],
+  "epsilon_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "lambda_grid": [
+    0.0,
+    0.03,
+    0.3,
+    3.0,
+    30.0
+  ],
+  "linear_arms": [
+    "ridge",
+    "original",
+    "P",
+    "F",
+    "W",
+    "B"
+  ]
+}

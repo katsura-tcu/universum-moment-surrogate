@@ -1,0 +1,41 @@
+{
+  "selected": {
+    "100": {
+      "base": "wd0.03_do0.4",
+      "aux": [
+        "gauss_mnist",
+        20,
+        160
+      ]
+    },
+    "1000": {
+      "base": "ls0.4",
+      "aux": [
+        "gauss_mnist",
+        1,
+        1
+      ]
+    }
+  },
+  "cycles": {
+    "100": 200,
+    "1000": 100
+  },
+  "rng": {
+    "initial": "seed",
+    "auxiliary": "seed+20",
+    "positives": "seed+40",
+    "evaluation": 90817,
+    "dropout_original": "seed+60",
+    "dropout_aux": "seed+80"
+  },
+  "split": {
+    "validation": 5000,
+    "validation_seed": 1730,
+    "train1000_seed": "1729+100*(draw-1)",
+    "train100_seed": "train1000_seed+2",
+    "test": "official t10k 10000"
+  },
+  "batch": 50,
+  "lr": 0.08
+}

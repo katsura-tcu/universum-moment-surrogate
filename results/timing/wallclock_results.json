@@ -1,0 +1,832 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "python": "3.12.3",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "elapsed_seconds": 144.7357351211831
+  },
+  "train_n": 1000,
+  "draw": 7,
+  "initialization_seed": 1,
+  "shape": [
+    784,
+    96,
+    10
+  ],
+  "labeled_batch": 50,
+  "learning_rate": 0.08,
+  "precision": "float32 parameters, labeled and noise arrays; native float64 closed-form calculations and fitted statistics; P sampling draws float64 normals and F sampling draws float32 coefficients as in production.",
+  "warmup": 20,
+  "updates_per_block": 200,
+  "repetitions": 5,
+  "definitions": {
+    "prepared_gradient": "Fixed initial model and prepared noise batch or fitted law. Sampled arms call the experiment's pixel_gradient (gradient only); closed forms return objective and gradients. Excludes sampling, parameter writes and supervised work.",
+    "aux_update": "Within training: production auxiliary update, including fresh sample generation and both layers' SGD writes. Excludes supervised work and one-time setup.",
+    "training_step": "Elapsed loop time for gathering the labeled batch, supervised SGD, and the auxiliary update, including fresh noise. Order generation, initialization, fitting, Stage 4 cache construction and scoring are outside the clock."
+  },
+  "supervised_order_sha256": "e1b2c783b85b150fb5e9e8c2d3f3d9f23abc937f8beb2759170d92904a97b1f5",
+  "trajectory_check": "20 paired steps: all four parameter arrays matched exactly for each condition against the archived training stream.",
+  "setup_ms": {
+    "closed_fit_P": 10.326437,
+    "sampler_init_P": 0.874784,
+    "closed_fit_F": 11.595908,
+    "sampler_init_F": 1.097192,
+    "stage4_contrast_basis": 0.05302,
+    "stage4_sobol_nodes": 6.089147
+  },
+  "primary": {
+    "orders": [
+      [
+        "P/noise50",
+        "F/noise50",
+        "P/noise500",
+        "F/noise500",
+        "P/stage2",
+        "F/stage2",
+        "P/stage3",
+        "F/stage3",
+        "P/stage4",
+        "F/stage4"
+      ],
+      [
+        "F/noise50",
+        "P/noise500",
+        "F/noise500",
+        "P/stage2",
+        "F/stage2",
+        "P/stage3",
+        "F/stage3",
+        "P/stage4",
+        "F/stage4",
+        "P/noise50"
+      ],
+      [
+        "P/noise500",
+        "F/noise500",
+        "P/stage2",
+        "F/stage2",
+        "P/stage3",
+        "F/stage3",
+        "P/stage4",
+        "F/stage4",
+        "P/noise50",
+        "F/noise50"
+      ],
+      [
+        "F/noise500",
+        "P/stage2",
+        "F/stage2",
+        "P/stage3",
+        "F/stage3",
+        "P/stage4",
+        "F/stage4",
+        "P/noise50",
+        "F/noise50",
+        "P/noise500"
+      ],
+      [
+        "P/stage2",
+        "F/stage2",
+        "P/stage3",
+        "F/stage3",
+        "P/stage4",
+        "F/stage4",
+        "P/noise50",
+        "F/noise50",
+        "P/noise500",
+        "F/noise500"
+      ]
+    ],
+    "raw_block_ns": [
+      {
+        "P/noise50": {
+          "prepared_gradient": 18921857,
+          "aux_update": 87762632,
+          "training_step": 108508906
+        },
+        "F/noise50": {
+          "prepared_gradient": 18695218,
+          "aux_update": 149319920,
+          "training_step": 170140522
+        },
+        "P/noise500": {
+          "prepared_gradient": 139882456,
+          "aux_update": 808688603,
+          "training_step": 829657659
+        },
+        "F/noise500": {
+          "prepared_gradient": 139826045,
+          "aux_update": 1436277602,
+          "training_step": 1458187591
+        },
+        "P/stage2": {
+          "prepared_gradient": 62972636,
+          "aux_update": 71367733,
+          "training_step": 93259553
+        },
+        "F/stage2": {
+          "prepared_gradient": 273950020,
+          "aux_update": 284986700,
+          "training_step": 307893571
+        },
+        "P/stage3": {
+          "prepared_gradient": 258821536,
+          "aux_update": 273812993,
+          "training_step": 298140040
+        },
+        "F/stage3": {
+          "prepared_gradient": 478246600,
+          "aux_update": 486520389,
+          "training_step": 511193468
+        },
+        "P/stage4": {
+          "prepared_gradient": 294304527,
+          "aux_update": 310580797,
+          "training_step": 334021006
+        },
+        "F/stage4": {
+          "prepared_gradient": 528971292,
+          "aux_update": 552179648,
+          "training_step": 577680608
+        }
+      },
+      {
+        "F/noise50": {
+          "prepared_gradient": 20534955,
+          "aux_update": 153821489,
+          "training_step": 176197598
+        },
+        "P/noise500": {
+          "prepared_gradient": 143087691,
+          "aux_update": 853269889,
+          "training_step": 877161915
+        },
+        "F/noise500": {
+          "prepared_gradient": 143157571,
+          "aux_update": 1447949199,
+          "training_step": 1470883447
+        },
+        "P/stage2": {
+          "prepared_gradient": 62298301,
+          "aux_update": 72079935,
+          "training_step": 94216465
+        },
+        "F/stage2": {
+          "prepared_gradient": 276347571,
+          "aux_update": 284681565,
+          "training_step": 307478210
+        },
+        "P/stage3": {
+          "prepared_gradient": 258993373,
+          "aux_update": 294052418,
+          "training_step": 318579822
+        },
+        "F/stage3": {
+          "prepared_gradient": 516622865,
+          "aux_update": 515582878,
+          "training_step": 539863680
+        },
+        "P/stage4": {
+          "prepared_gradient": 321019045,
+          "aux_update": 342782067,
+          "training_step": 369120225
+        },
+        "F/stage4": {
+          "prepared_gradient": 551007691,
+          "aux_update": 551652321,
+          "training_step": 576194782
+        },
+        "P/noise50": {
+          "prepared_gradient": 20189578,
+          "aux_update": 92764683,
+          "training_step": 114567132
+        }
+      },
+      {
+        "P/noise500": {
+          "prepared_gradient": 142339215,
+          "aux_update": 808954757,
+          "training_step": 829978030
+        },
+        "F/noise500": {
+          "prepared_gradient": 140529587,
+          "aux_update": 1483942174,
+          "training_step": 1506852897
+        },
+        "P/stage2": {
+          "prepared_gradient": 65659336,
+          "aux_update": 71448307,
+          "training_step": 93069432
+        },
+        "F/stage2": {
+          "prepared_gradient": 273545688,
+          "aux_update": 282231438,
+          "training_step": 304198801
+        },
+        "P/stage3": {
+          "prepared_gradient": 257511641,
+          "aux_update": 273546421,
+          "training_step": 297032871
+        },
+        "F/stage3": {
+          "prepared_gradient": 475714089,
+          "aux_update": 483900413,
+          "training_step": 507135417
+        },
+        "P/stage4": {
+          "prepared_gradient": 294059811,
+          "aux_update": 310259858,
+          "training_step": 333476853
+        },
+        "F/stage4": {
+          "prepared_gradient": 541584642,
+          "aux_update": 549502104,
+          "training_step": 573873783
+        },
+        "P/noise50": {
+          "prepared_gradient": 20079048,
+          "aux_update": 92486179,
+          "training_step": 114192663
+        },
+        "F/noise50": {
+          "prepared_gradient": 19955949,
+          "aux_update": 154099497,
+          "training_step": 175948416
+        }
+      },
+      {
+        "F/noise500": {
+          "prepared_gradient": 142595552,
+          "aux_update": 1481018164,
+          "training_step": 1504325472
+        },
+        "P/stage2": {
+          "prepared_gradient": 67842180,
+          "aux_update": 77246781,
+          "training_step": 100212961
+        },
+        "F/stage2": {
+          "prepared_gradient": 282754940,
+          "aux_update": 284094238,
+          "training_step": 306318864
+        },
+        "P/stage3": {
+          "prepared_gradient": 256543915,
+          "aux_update": 273808797,
+          "training_step": 297461086
+        },
+        "F/stage3": {
+          "prepared_gradient": 477489332,
+          "aux_update": 486119211,
+          "training_step": 509674194
+        },
+        "P/stage4": {
+          "prepared_gradient": 294326457,
+          "aux_update": 308879314,
+          "training_step": 332007290
+        },
+        "F/stage4": {
+          "prepared_gradient": 511465090,
+          "aux_update": 520939929,
+          "training_step": 544068050
+        },
+        "P/noise50": {
+          "prepared_gradient": 19001686,
+          "aux_update": 87663919,
+          "training_step": 108189844
+        },
+        "F/noise50": {
+          "prepared_gradient": 18651398,
+          "aux_update": 154970792,
+          "training_step": 177078667
+        },
+        "P/noise500": {
+          "prepared_gradient": 140125799,
+          "aux_update": 811279713,
+          "training_step": 832332568
+        }
+      },
+      {
+        "P/stage2": {
+          "prepared_gradient": 61993772,
+          "aux_update": 71454297,
+          "training_step": 93153941
+        },
+        "F/stage2": {
+          "prepared_gradient": 273553303,
+          "aux_update": 283705950,
+          "training_step": 305886834
+        },
+        "P/stage3": {
+          "prepared_gradient": 258711568,
+          "aux_update": 274641364,
+          "training_step": 298279038
+        },
+        "F/stage3": {
+          "prepared_gradient": 477379369,
+          "aux_update": 486432656,
+          "training_step": 509831609
+        },
+        "P/stage4": {
+          "prepared_gradient": 294188617,
+          "aux_update": 309456181,
+          "training_step": 332571394
+        },
+        "F/stage4": {
+          "prepared_gradient": 513194964,
+          "aux_update": 521964617,
+          "training_step": 545130888
+        },
+        "P/noise50": {
+          "prepared_gradient": 18844826,
+          "aux_update": 87448864,
+          "training_step": 107960635
+        },
+        "F/noise50": {
+          "prepared_gradient": 18756437,
+          "aux_update": 149351851,
+          "training_step": 170231234
+        },
+        "P/noise500": {
+          "prepared_gradient": 139854179,
+          "aux_update": 808556118,
+          "training_step": 829594221
+        },
+        "F/noise500": {
+          "prepared_gradient": 139526551,
+          "aux_update": 1432423951,
+          "training_step": 1453681104
+        }
+      }
+    ],
+    "ms_per_update": {
+      "P/noise50": {
+        "prepared_gradient": {
+          "median": 0.09500843,
+          "min": 0.09422413,
+          "max": 0.10094789,
+          "relative_span": 0.07077014113379197
+        },
+        "aux_update": {
+          "median": 0.43881316,
+          "min": 0.43724432,
+          "max": 0.463823415,
+          "relative_span": 0.06057041452448691
+        },
+        "training_step": {
+          "median": 0.54254453,
+          "min": 0.539803175,
+          "max": 0.57283566,
+          "relative_span": 0.06088437570276489
+        }
+      },
+      "F/noise50": {
+        "prepared_gradient": {
+          "median": 0.093782185,
+          "min": 0.09325699,
+          "max": 0.102674775,
+          "relative_span": 0.10042189782633021
+        },
+        "aux_update": {
+          "median": 0.769107445,
+          "min": 0.7465996,
+          "max": 0.77485396,
+          "relative_span": 0.03673655766002879
+        },
+        "training_step": {
+          "median": 0.87974208,
+          "min": 0.85070261,
+          "max": 0.885393335,
+          "relative_span": 0.03943283581478781
+        }
+      },
+      "P/noise500": {
+        "prepared_gradient": {
+          "median": 0.700628995,
+          "min": 0.699270895,
+          "max": 0.715438455,
+          "relative_span": 0.023075779214647093
+        },
+        "aux_update": {
+          "median": 4.044773785,
+          "min": 4.04278059,
+          "max": 4.266349445,
+          "relative_span": 0.05527351265702509
+        },
+        "training_step": {
+          "median": 4.14989015,
+          "min": 4.147971105,
+          "max": 4.385809575,
+          "relative_span": 0.05731199174031144
+        }
+      },
+      "F/noise500": {
+        "prepared_gradient": {
+          "median": 0.702647935,
+          "min": 0.697632755,
+          "max": 0.715787855,
+          "relative_span": 0.02583811763426015
+        },
+        "aux_update": {
+          "median": 7.239745995,
+          "min": 7.162119755,
+          "max": 7.41971087,
+          "relative_span": 0.03558013156509924
+        },
+        "training_step": {
+          "median": 7.354417235,
+          "min": 7.26840552,
+          "max": 7.534264485,
+          "relative_span": 0.036149562433684744
+        }
+      },
+      "P/stage2": {
+        "prepared_gradient": {
+          "median": 0.31486318,
+          "min": 0.30996886,
+          "max": 0.3392109,
+          "relative_span": 0.09287221198744156
+        },
+        "aux_update": {
+          "median": 0.357271485,
+          "min": 0.356838665,
+          "max": 0.386233905,
+          "relative_span": 0.08227703926609198
+        },
+        "training_step": {
+          "median": 0.466297765,
+          "min": 0.46534716,
+          "max": 0.501064805,
+          "relative_span": 0.0765983619930067
+        }
+      },
+      "F/stage2": {
+        "prepared_gradient": {
+          "median": 1.3697501,
+          "min": 1.36772844,
+          "max": 1.4137747,
+          "relative_span": 0.033616540710601155
+        },
+        "aux_update": {
+          "median": 1.42047119,
+          "min": 1.41115719,
+          "max": 1.4249335,
+          "relative_span": 0.009698408596375774
+        },
+        "training_step": {
+          "median": 1.53159432,
+          "min": 1.520994005,
+          "max": 1.539467855,
+          "relative_span": 0.012061842851441318
+        }
+      },
+      "P/stage3": {
+        "prepared_gradient": {
+          "median": 1.29355784,
+          "min": 1.282719575,
+          "max": 1.294966865,
+          "relative_span": 0.009467910611557896
+        },
+        "aux_update": {
+          "median": 1.369064965,
+          "min": 1.367732105,
+          "max": 1.47026209,
+          "relative_span": 0.07489051843496711
+        },
+        "training_step": {
+          "median": 1.4907002,
+          "min": 1.485164355,
+          "max": 1.59289911,
+          "relative_span": 0.07227124206463517
+        }
+      },
+      "F/stage3": {
+        "prepared_gradient": {
+          "median": 2.38744666,
+          "min": 2.378570445,
+          "max": 2.583114325,
+          "relative_span": 0.08567474340976486
+        },
+        "aux_update": {
+          "median": 2.43216328,
+          "min": 2.419502065,
+          "max": 2.57791439,
+          "relative_span": 0.06513227393187188
+        },
+        "training_step": {
+          "median": 2.549158045,
+          "min": 2.535677085,
+          "max": 2.6993184,
+          "relative_span": 0.06419426026604012
+        }
+      },
+      "P/stage4": {
+        "prepared_gradient": {
+          "median": 1.471522635,
+          "min": 1.470299055,
+          "max": 1.605095225,
+          "relative_span": 0.0916031916831507
+        },
+        "aux_update": {
+          "median": 1.55129929,
+          "min": 1.54439657,
+          "max": 1.713910335,
+          "relative_span": 0.10927212182247568
+        },
+        "training_step": {
+          "median": 1.667384265,
+          "min": 1.66003645,
+          "max": 1.845601125,
+          "relative_span": 0.11129088770667987
+        }
+      },
+      "F/stage4": {
+        "prepared_gradient": {
+          "median": 2.64485646,
+          "min": 2.55732545,
+          "max": 2.755038455,
+          "relative_span": 0.07475377510657051
+        },
+        "aux_update": {
+          "median": 2.74751052,
+          "min": 2.604699645,
+          "max": 2.76089824,
+          "relative_span": 0.05685095429589102
+        },
+        "training_step": {
+          "median": 2.869368915,
+          "min": 2.72034025,
+          "max": 2.88840304,
+          "relative_span": 0.05857134268146207
+        }
+      }
+    }
+  },
+  "retry": null,
+  "retry_cells": [],
+  "selected_ms_per_update": {
+    "P/noise50": {
+      "prepared_gradient": {
+        "median": 0.09500843,
+        "min": 0.09422413,
+        "max": 0.10094789,
+        "relative_span": 0.07077014113379197
+      },
+      "aux_update": {
+        "median": 0.43881316,
+        "min": 0.43724432,
+        "max": 0.463823415,
+        "relative_span": 0.06057041452448691
+      },
+      "training_step": {
+        "median": 0.54254453,
+        "min": 0.539803175,
+        "max": 0.57283566,
+        "relative_span": 0.06088437570276489
+      }
+    },
+    "F/noise50": {
+      "prepared_gradient": {
+        "median": 0.093782185,
+        "min": 0.09325699,
+        "max": 0.102674775,
+        "relative_span": 0.10042189782633021
+      },
+      "aux_update": {
+        "median": 0.769107445,
+        "min": 0.7465996,
+        "max": 0.77485396,
+        "relative_span": 0.03673655766002879
+      },
+      "training_step": {
+        "median": 0.87974208,
+        "min": 0.85070261,
+        "max": 0.885393335,
+        "relative_span": 0.03943283581478781
+      }
+    },
+    "P/noise500": {
+      "prepared_gradient": {
+        "median": 0.700628995,
+        "min": 0.699270895,
+        "max": 0.715438455,
+        "relative_span": 0.023075779214647093
+      },
+      "aux_update": {
+        "median": 4.044773785,
+        "min": 4.04278059,
+        "max": 4.266349445,
+        "relative_span": 0.05527351265702509
+      },
+      "training_step": {
+        "median": 4.14989015,
+        "min": 4.147971105,
+        "max": 4.385809575,
+        "relative_span": 0.05731199174031144
+      }
+    },
+    "F/noise500": {
+      "prepared_gradient": {
+        "median": 0.702647935,
+        "min": 0.697632755,
+        "max": 0.715787855,
+        "relative_span": 0.02583811763426015
+      },
+      "aux_update": {
+        "median": 7.239745995,
+        "min": 7.162119755,
+        "max": 7.41971087,
+        "relative_span": 0.03558013156509924
+      },
+      "training_step": {
+        "median": 7.354417235,
+        "min": 7.26840552,
+        "max": 7.534264485,
+        "relative_span": 0.036149562433684744
+      }
+    },
+    "P/stage2": {
+      "prepared_gradient": {
+        "median": 0.31486318,
+        "min": 0.30996886,
+        "max": 0.3392109,
+        "relative_span": 0.09287221198744156
+      },
+      "aux_update": {
+        "median": 0.357271485,
+        "min": 0.356838665,
+        "max": 0.386233905,
+        "relative_span": 0.08227703926609198
+      },
+      "training_step": {
+        "median": 0.466297765,
+        "min": 0.46534716,
+        "max": 0.501064805,
+        "relative_span": 0.0765983619930067
+      }
+    },
+    "F/stage2": {
+      "prepared_gradient": {
+        "median": 1.3697501,
+        "min": 1.36772844,
+        "max": 1.4137747,
+        "relative_span": 0.033616540710601155
+      },
+      "aux_update": {
+        "median": 1.42047119,
+        "min": 1.41115719,
+        "max": 1.4249335,
+        "relative_span": 0.009698408596375774
+      },
+      "training_step": {
+        "median": 1.53159432,
+        "min": 1.520994005,
+        "max": 1.539467855,
+        "relative_span": 0.012061842851441318
+      }
+    },
+    "P/stage3": {
+      "prepared_gradient": {
+        "median": 1.29355784,
+        "min": 1.282719575,
+        "max": 1.294966865,
+        "relative_span": 0.009467910611557896
+      },
+      "aux_update": {
+        "median": 1.369064965,
+        "min": 1.367732105,
+        "max": 1.47026209,
+        "relative_span": 0.07489051843496711
+      },
+      "training_step": {
+        "median": 1.4907002,
+        "min": 1.485164355,
+        "max": 1.59289911,
+        "relative_span": 0.07227124206463517
+      }
+    },
+    "F/stage3": {
+      "prepared_gradient": {
+        "median": 2.38744666,
+        "min": 2.378570445,
+        "max": 2.583114325,
+        "relative_span": 0.08567474340976486
+      },
+      "aux_update": {
+        "median": 2.43216328,
+        "min": 2.419502065,
+        "max": 2.57791439,
+        "relative_span": 0.06513227393187188
+      },
+      "training_step": {
+        "median": 2.549158045,
+        "min": 2.535677085,
+        "max": 2.6993184,
+        "relative_span": 0.06419426026604012
+      }
+    },
+    "P/stage4": {
+      "prepared_gradient": {
+        "median": 1.471522635,
+        "min": 1.470299055,
+        "max": 1.605095225,
+        "relative_span": 0.0916031916831507
+      },
+      "aux_update": {
+        "median": 1.55129929,
+        "min": 1.54439657,
+        "max": 1.713910335,
+        "relative_span": 0.10927212182247568
+      },
+      "training_step": {
+        "median": 1.667384265,
+        "min": 1.66003645,
+        "max": 1.845601125,
+        "relative_span": 0.11129088770667987
+      }
+    },
+    "F/stage4": {
+      "prepared_gradient": {
+        "median": 2.64485646,
+        "min": 2.55732545,
+        "max": 2.755038455,
+        "relative_span": 0.07475377510657051
+      },
+      "aux_update": {
+        "median": 2.74751052,
+        "min": 2.604699645,
+        "max": 2.76089824,
+        "relative_span": 0.05685095429589102
+      },
+      "training_step": {
+        "median": 2.869368915,
+        "min": 2.72034025,
+        "max": 2.88840304,
+        "relative_span": 0.05857134268146207
+      }
+    }
+  },
+  "full_training": {
+    "steps": 4000,
+    "repetitions": 1,
+    "wall_ns": {
+      "P/noise50": 2156315569,
+      "F/noise50": 3413718341,
+      "P/noise500": 16720476970,
+      "F/noise500": 29313402665,
+      "P/stage2": 1865807602,
+      "F/stage2": 6119179076,
+      "P/stage3": 6685614472,
+      "F/stage3": 10212996838,
+      "P/stage4": 7420926740,
+      "F/stage4": 10946013484
+    },
+    "definition": "Archived training loop including model, ordering and per-draw law/sampler initialization; MNIST loaded and process-wide Stage 4 cache already populated. No evaluation, logging or checkpoint I/O in timed loop."
+  },
+  "cnn": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.12.0+cu130",
+    "cuda": "13.0",
+    "unit": "ms/pair",
+    "definition": "bridge_formula.cost_benchmark: static supervised and auxiliary forward/backward on synthetic CIFAR-10-shaped inputs. Full sample-moment (50 images) or baseline closed-form propagation, no optimizer or sampling in timed graph. Each outer value is the original median of three synchronized blocks of 80 (sample) or 15 (closed) graph replays.",
+    "raw": {
+      "sample": [
+        0.5885606369702145,
+        0.5755830992711708,
+        0.5622622004011646,
+        0.5752577242674306,
+        0.5665802891599014
+      ],
+      "conv_closed": [
+        4.1502620714406175,
+        4.094137142722805,
+        4.320796858519316,
+        4.205499667053422,
+        4.185341205447912
+      ]
+    },
+    "summary": {
+      "sample": {
+        "median": 0.5752577242674306,
+        "min": 0.5622622004011646,
+        "max": 0.5885606369702145,
+        "relative_span": 0.045715920811910934
+      },
+      "conv_closed": {
+        "median": 4.185341205447912,
+        "min": 4.094137142722805,
+        "max": 4.320796858519316,
+        "relative_span": 0.05415561233131379
+      }
+    }
+  }
+}

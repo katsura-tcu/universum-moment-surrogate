@@ -1,0 +1,5858 @@
+[
+  {
+    "key": "confirm-100-plain-G",
+    "printed": [
+      "+0.556",
+      "+0.417",
+      "+0.694"
+    ],
+    "terms": [
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "100",
+          "base": "plain",
+          "condition": "selected"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "100",
+          "base": "plain",
+          "condition": "none"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "wins": 95,
+    "holm": {
+      "file": "mnist/stats/claims.csv",
+      "family": "i",
+      "comparison": "通常、採択済み補助 gauss_mnist p=20 r=8 − 補助なし"
+    }
+  },
+  {
+    "key": "confirm-100-plain-P",
+    "printed": [
+      "-0.139",
+      "-0.498",
+      "+0.220"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "pix-full"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "holm": {
+      "family": "why2_vs_plain",
+      "value": "0.43021"
+    },
+    "wins": 40
+  },
+  {
+    "key": "confirm-100-tuned-G",
+    "printed": [
+      "+0.327",
+      "+0.190",
+      "+0.463"
+    ],
+    "terms": [
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "100",
+          "base": "wd0.03_do0.4",
+          "condition": "selected"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "100",
+          "base": "wd0.03_do0.4",
+          "condition": "none"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "wins": 84,
+    "holm": {
+      "file": "mnist/stats/claims.csv",
+      "family": "v",
+      "comparison": "WD 0.03 × DO 0.4、採択済み補助 gauss_mnist p=20 r=8 − 補助なし"
+    }
+  },
+  {
+    "key": "confirm-100-tuned-P",
+    "printed": [
+      "-0.354",
+      "-0.631",
+      "-0.077"
+    ],
+    "terms": [
+      {
+        "file": "mnist/pixbase/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "base-P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/pixbase/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "base"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "holm": {
+      "family": "pixbase_A",
+      "value": "0.014515"
+    },
+    "wins": 29
+  },
+  {
+    "key": "confirm-1000-plain-G",
+    "printed": [
+      "+0.543",
+      "+0.513",
+      "+0.573"
+    ],
+    "terms": [
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "1000",
+          "base": "plain",
+          "condition": "selected"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "1000",
+          "base": "plain",
+          "condition": "none"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "wins": 100,
+    "holm": {
+      "file": "mnist/stats/claims.csv",
+      "family": "i",
+      "comparison": "通常、採択済み補助 gauss_mnist p=1 r=1 − 補助なし"
+    }
+  },
+  {
+    "key": "confirm-1000-plain-P",
+    "printed": [
+      "+1.396",
+      "+1.271",
+      "+1.522"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "pix-full"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "holm": {
+      "family": "why2_vs_plain",
+      "value": "1.5259e-05"
+    },
+    "wins": 100
+  },
+  {
+    "key": "confirm-1000-tuned-G",
+    "printed": [
+      "+0.542",
+      "+0.494",
+      "+0.591"
+    ],
+    "terms": [
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "1000",
+          "base": "ls0.4",
+          "condition": "selected"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/confirm/results.csv",
+        "where": {
+          "n": "1000",
+          "base": "ls0.4",
+          "condition": "none"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "wins": 98,
+    "holm": {
+      "file": "mnist/stats/claims.csv",
+      "family": "v",
+      "comparison": "LS 0.4、採択済み補助 gauss_mnist p=1 r=1 − 補助なし"
+    }
+  },
+  {
+    "key": "confirm-1000-tuned-P",
+    "printed": [
+      "+0.820",
+      "+0.726",
+      "+0.915"
+    ],
+    "terms": [
+      {
+        "file": "mnist/pixbase/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "base-P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/pixbase/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "base"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5,
+    "holm": {
+      "family": "pixbase_A",
+      "value": "7.6294e-06"
+    },
+    "wins": 99
+  },
+  {
+    "key": "dose-100",
+    "printed": [
+      "+0.2422",
+      "+0.1408",
+      "+0.3436"
+    ],
+    "terms": [
+      {
+        "file": "mnist/dose/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "p20-q1"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/dose/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "none"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "dose-1000",
+    "printed": [
+      "+0.2743",
+      "+0.2465",
+      "+0.3021"
+    ],
+    "terms": [
+      {
+        "file": "mnist/dose/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "p20-q1"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/dose/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "none"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "dose-excess",
+    "printed": [
+      "-0.1642",
+      "-0.2058",
+      "-0.1226"
+    ],
+    "terms": [
+      {
+        "file": "mnist/dose/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "p20-q640"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/dose/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "p100-q400"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "dose-P-light",
+    "printed": [
+      "+0.482",
+      "+0.137",
+      "+0.826"
+    ],
+    "terms": [
+      {
+        "file": "mnist/pixsweep/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "light-P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/pixsweep/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "dose-P-heavy",
+    "printed": [
+      "-0.043",
+      "-0.477",
+      "+0.392"
+    ],
+    "terms": [
+      {
+        "file": "mnist/pixsweep/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "heavy-P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/pixsweep/results.csv",
+        "where": {
+          "n": "100",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "control-updates",
+    "printed": [
+      "+0.068",
+      "+0.053",
+      "+0.084"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "long"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "control-null",
+    "printed": [
+      "-0.001",
+      "-0.003",
+      "+0.002"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "plain"
+        },
+        "col": "post_errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "control-orig-mean",
+    "printed": [
+      "+0.099",
+      "+0.073",
+      "+0.124"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "orig-mean"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "control-orig-hi",
+    "printed": [
+      "+0.447",
+      "+0.418",
+      "+0.477"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "orig-hi"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "control-orig-lo",
+    "printed": [
+      "+0.407",
+      "+0.380",
+      "+0.435"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "orig-lo"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "control-P-restriction",
+    "printed": [
+      "+0.018",
+      "+0.002",
+      "+0.034"
+    ],
+    "terms": [
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "hi"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/why2/results.csv",
+        "where": {
+          "n": "1000",
+          "condition": "pix-full"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 5
+  },
+  {
+    "key": "t4-100-G",
+    "printed": [
+      "+0.001",
+      "-0.021",
+      "+0.022"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-G-noise",
+    "printed": [
+      "+0.440"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-G-F2c",
+    "printed": [
+      "+0.440"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-100-M",
+    "printed": [
+      "+0.019",
+      "-0.023",
+      "+0.061"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-M-noise",
+    "printed": [
+      "+0.177"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-M-F2c",
+    "printed": [
+      "+0.196"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-100-S",
+    "printed": [
+      "-0.004",
+      "-0.024",
+      "+0.016"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-S-noise",
+    "printed": [
+      "+0.478"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-S-F2c",
+    "printed": [
+      "+0.474"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-100-P",
+    "printed": [
+      "+0.010",
+      "-0.039",
+      "+0.059"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-P-noise",
+    "printed": [
+      "+0.374"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-100-P-F2c",
+    "printed": [
+      "+0.385"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "100",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-300-G",
+    "printed": [
+      "-0.011",
+      "-0.029",
+      "+0.007"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-G-noise",
+    "printed": [
+      "+0.431"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-G-F2c",
+    "printed": [
+      "+0.420"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-300-M",
+    "printed": [
+      "-0.053",
+      "-0.088",
+      "-0.018"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-M-noise",
+    "printed": [
+      "+0.848"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-M-F2c",
+    "printed": [
+      "+0.794"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-300-S",
+    "printed": [
+      "-0.011",
+      "-0.031",
+      "+0.010"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-S-noise",
+    "printed": [
+      "+0.458"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-S-F2c",
+    "printed": [
+      "+0.447"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-300-P",
+    "printed": [
+      "-0.093",
+      "-0.129",
+      "-0.057"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-P-noise",
+    "printed": [
+      "+1.152"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-300-P-F2c",
+    "printed": [
+      "+1.059"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "300",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-1000-G",
+    "printed": [
+      "-0.011",
+      "-0.031",
+      "+0.009"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-G-noise",
+    "printed": [
+      "+0.553"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-G-F2c",
+    "printed": [
+      "+0.542"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-1000-M",
+    "printed": [
+      "-0.053",
+      "-0.078",
+      "-0.029"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-M-noise",
+    "printed": [
+      "+1.214"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-M-F2c",
+    "printed": [
+      "+1.161"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-1000-S",
+    "printed": [
+      "-0.013",
+      "-0.032",
+      "+0.005"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-S-noise",
+    "printed": [
+      "+0.578"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-S-F2c",
+    "printed": [
+      "+0.565"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-1000-P",
+    "printed": [
+      "-0.142",
+      "-0.176",
+      "-0.108"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-P-noise",
+    "printed": [
+      "+1.492"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-1000-P-F2c",
+    "printed": [
+      "+1.350"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-3000-G",
+    "printed": [
+      "-0.016",
+      "-0.036",
+      "+0.004"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-G-noise",
+    "printed": [
+      "+0.399"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-G-F2c",
+    "printed": [
+      "+0.383"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-3000-M",
+    "printed": [
+      "-0.060",
+      "-0.084",
+      "-0.036"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-M-noise",
+    "printed": [
+      "+0.961"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-M-F2c",
+    "printed": [
+      "+0.901"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-3000-S",
+    "printed": [
+      "-0.015",
+      "-0.035",
+      "+0.005"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-S-noise",
+    "printed": [
+      "+0.417"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-S-F2c",
+    "printed": [
+      "+0.402"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-3000-P",
+    "printed": [
+      "-0.101",
+      "-0.126",
+      "-0.076"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-P-noise",
+    "printed": [
+      "+1.164"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-3000-P-F2c",
+    "printed": [
+      "+1.063"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "3000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-10000-G",
+    "printed": [
+      "-0.004",
+      "-0.022",
+      "+0.015"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-G-noise",
+    "printed": [
+      "+0.093"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-G-F2c",
+    "printed": [
+      "+0.090"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:G"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-10000-M",
+    "printed": [
+      "-0.023",
+      "-0.049",
+      "+0.003"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-M-noise",
+    "printed": [
+      "+0.162"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-M-F2c",
+    "printed": [
+      "+0.139"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-10000-S",
+    "printed": [
+      "-0.004",
+      "-0.023",
+      "+0.014"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-S-noise",
+    "printed": [
+      "+0.097"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-S-F2c",
+    "printed": [
+      "+0.092"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t4-10000-P",
+    "printed": [
+      "-0.017",
+      "-0.037",
+      "+0.004"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-P-noise",
+    "printed": [
+      "+0.223"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "gain-10000-P-F2c",
+    "printed": [
+      "+0.206"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "10000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "mnist-gain-noise",
+    "printed": [
+      "+1.492",
+      "+1.330",
+      "+1.654"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "noise:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "mnist-gain-F2c",
+    "printed": [
+      "+1.350",
+      "+1.207",
+      "+1.493"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "F2c:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "b1-MNIST-1000-original",
+    "printed": [
+      "+0.013",
+      "-0.258",
+      "+0.284"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "dense-original-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "original"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-MNIST-5000-original",
+    "printed": [
+      "+0.064",
+      "-0.273",
+      "+0.400"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "dense-original-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "original"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-MNIST-1000-P",
+    "printed": [
+      "+0.084",
+      "-0.017",
+      "+0.184"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "dense-P-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "P"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-MNIST-5000-P",
+    "printed": [
+      "-0.051",
+      "-0.079",
+      "-0.022"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "dense-P-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "P"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-Fashion-MNIST-1000-original",
+    "printed": [
+      "+0.163",
+      "-0.255",
+      "+0.581"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "dense-original-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "original"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-Fashion-MNIST-5000-original",
+    "printed": [
+      "-0.071",
+      "-0.214",
+      "+0.072"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "dense-original-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "original"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-Fashion-MNIST-1000-P",
+    "printed": [
+      "+0.015",
+      "-0.041",
+      "+0.071"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "dense-P-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "1000",
+          "arm": "P"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-Fashion-MNIST-5000-P",
+    "printed": [
+      "+0.053",
+      "-0.041",
+      "+0.146"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "dense-P-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "Fashion-MNIST",
+          "model": "M1",
+          "n": "5000",
+          "arm": "P"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-CIFAR-10-1000-original",
+    "printed": [
+      "-0.172",
+      "-0.325",
+      "-0.018"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "1000",
+          "arm": "dense-original-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "1000",
+          "arm": "original"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-CIFAR-10-5000-original",
+    "printed": [
+      "+0.032",
+      "-0.464",
+      "+0.528"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "5000",
+          "arm": "dense-original-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "5000",
+          "arm": "original"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-CIFAR-10-1000-P",
+    "printed": [
+      "+0.159",
+      "+0.085",
+      "+0.234"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "1000",
+          "arm": "dense-P-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "1000",
+          "arm": "P"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "b1-CIFAR-10-5000-P",
+    "printed": [
+      "+0.143",
+      "-0.186",
+      "+0.471"
+    ],
+    "terms": [
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "5000",
+          "arm": "dense-P-full"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 24
+      },
+      {
+        "file": "bridge/formula_more/new_individuals.csv",
+        "where": {
+          "dataset": "CIFAR-10",
+          "model": "M1",
+          "n": "5000",
+          "arm": "P"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 24
+      }
+    ],
+    "draws": 18,
+    "seeds": 3
+  },
+  {
+    "key": "t6-out",
+    "printed": [
+      "+1.450",
+      "+1.337",
+      "+1.563"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "out_only:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t6-hid",
+    "printed": [
+      "+1.089",
+      "+0.985",
+      "+1.194"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "hid_only:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t6-pos",
+    "printed": [
+      "-0.043",
+      "-0.104",
+      "+0.018"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "pos_only:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t6-spread",
+    "printed": [
+      "+1.005",
+      "+0.874",
+      "+1.135"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "spread_only:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t6-first",
+    "printed": [
+      "+1.280",
+      "+1.131",
+      "+1.429"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "first_only:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "t6-last",
+    "printed": [
+      "-2.576",
+      "-3.615",
+      "-1.538"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "last_only:P"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "plain"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "center-M",
+    "printed": [
+      "+0.373",
+      "+0.260",
+      "+0.486"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/supplement_individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "spread_only:M"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "spread_only:G"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "center-S",
+    "printed": [
+      "+0.032",
+      "-0.004",
+      "+0.068"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_formula/supplement_individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "spread_only:S"
+        },
+        "col": "errors",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_formula/individuals.csv",
+        "where": {
+          "n": "1000",
+          "panel": "spread_only:G"
+        },
+        "col": "errors",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-base",
+    "printed": [
+      "-0.043",
+      "-0.104",
+      "+0.018"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-base",
+    "printed": [
+      "+0.547",
+      "+0.355",
+      "+0.740"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-standardize",
+    "printed": [
+      "+0.332",
+      "+0.244",
+      "+0.420"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_standardize",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_standardize",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-standardize",
+    "printed": [
+      "+0.218",
+      "+0.118",
+      "+0.318"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_standardize",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_standardize",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-lr",
+    "printed": [
+      "+0.086",
+      "+0.014",
+      "+0.157"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_lr",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_lr",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-lr",
+    "printed": [
+      "-0.020",
+      "-0.112",
+      "+0.073"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_lr",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_lr",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-momentum",
+    "printed": [
+      "+0.267",
+      "+0.162",
+      "+0.371"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_momentum",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_momentum",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-momentum",
+    "printed": [
+      "+0.462",
+      "+0.367",
+      "+0.556"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_momentum",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_momentum",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-decay",
+    "printed": [
+      "-0.129",
+      "-0.192",
+      "-0.066"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_decay",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_decay",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-decay",
+    "printed": [
+      "+1.778",
+      "+1.516",
+      "+2.041"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_decay",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_decay",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-updates",
+    "printed": [
+      "-0.155",
+      "-0.221",
+      "-0.088"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_updates",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_updates",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-updates",
+    "printed": [
+      "+0.061",
+      "-0.046",
+      "+0.167"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_updates",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_updates",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-weights",
+    "printed": [
+      "-0.271",
+      "-0.344",
+      "-0.197"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_weights",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_weights",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-weights",
+    "printed": [
+      "+0.116",
+      "-0.026",
+      "+0.258"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_weights",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_weights",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-biases",
+    "printed": [
+      "-0.028",
+      "-0.101",
+      "+0.046"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_biases",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_biases",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-biases",
+    "printed": [
+      "+0.444",
+      "+0.320",
+      "+0.567"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_biases",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_biases",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-pool",
+    "printed": [
+      "-0.042",
+      "-0.144",
+      "+0.061"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_pool",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_pool",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-pool",
+    "printed": [
+      "+0.411",
+      "+0.269",
+      "+0.552"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_pool",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_pool",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-draw_rule",
+    "printed": [
+      "-0.059",
+      "-0.150",
+      "+0.032"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_draw_rule",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_draw_rule",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-draw_rule",
+    "printed": [
+      "+0.374",
+      "+0.215",
+      "+0.533"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_draw_rule",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_draw_rule",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-order",
+    "printed": [
+      "-0.052",
+      "-0.117",
+      "+0.013"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_order",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_order",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-order",
+    "printed": [
+      "+0.517",
+      "+0.294",
+      "+0.740"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_order",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_order",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-real_math",
+    "printed": [
+      "-0.069",
+      "-0.136",
+      "-0.002"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_real_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_real_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-real_math",
+    "printed": [
+      "+0.531",
+      "+0.335",
+      "+0.727"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_real_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_real_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-penalty_math",
+    "printed": [
+      "-0.054",
+      "-0.118",
+      "+0.011"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_penalty_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_penalty_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-penalty_math",
+    "printed": [
+      "+0.551",
+      "+0.357",
+      "+0.744"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_penalty_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_penalty_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-N-noise_rng",
+    "printed": [
+      "-0.043",
+      "-0.104",
+      "+0.018"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_noise_rng",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N_noise_rng",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-1000-T-noise_rng",
+    "printed": [
+      "+0.547",
+      "+0.355",
+      "+0.740"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_noise_rng",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_noise_rng",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-base",
+    "printed": [
+      "-0.788",
+      "-0.995",
+      "-0.581"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-base",
+    "printed": [
+      "+1.342",
+      "+0.599",
+      "+2.084"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-standardize",
+    "printed": [
+      "-0.075",
+      "-0.310",
+      "+0.161"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_standardize",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_standardize",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-standardize",
+    "printed": [
+      "-0.433",
+      "-0.691",
+      "-0.176"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_standardize",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_standardize",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-lr",
+    "printed": [
+      "-0.652",
+      "-0.898",
+      "-0.406"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_lr",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_lr",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-lr",
+    "printed": [
+      "+0.155",
+      "-0.400",
+      "+0.710"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_lr",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_lr",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-momentum",
+    "printed": [
+      "-0.205",
+      "-0.572",
+      "+0.162"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_momentum",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_momentum",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-momentum",
+    "printed": [
+      "-0.570",
+      "-0.749",
+      "-0.390"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_momentum",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_momentum",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-decay",
+    "printed": [
+      "-0.837",
+      "-1.026",
+      "-0.648"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_decay",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_decay",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-decay",
+    "printed": [
+      "+1.598",
+      "+0.885",
+      "+2.311"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_decay",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_decay",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-updates",
+    "printed": [
+      "-0.855",
+      "-1.080",
+      "-0.629"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_updates",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_updates",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-updates",
+    "printed": [
+      "+0.395",
+      "+0.116",
+      "+0.674"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_updates",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_updates",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-weights",
+    "printed": [
+      "-0.785",
+      "-0.972",
+      "-0.598"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_weights",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_weights",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-weights",
+    "printed": [
+      "+0.761",
+      "+0.345",
+      "+1.176"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_weights",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_weights",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-biases",
+    "printed": [
+      "-0.775",
+      "-0.993",
+      "-0.557"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_biases",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_biases",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-biases",
+    "printed": [
+      "+1.437",
+      "+0.757",
+      "+2.117"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_biases",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_biases",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-pool",
+    "printed": [
+      "-0.696",
+      "-0.848",
+      "-0.544"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_pool",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_pool",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-pool",
+    "printed": [
+      "+0.272",
+      "-0.214",
+      "+0.758"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_pool",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_pool",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-draw_rule",
+    "printed": [
+      "-0.918",
+      "-1.048",
+      "-0.789"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_draw_rule",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_draw_rule",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-draw_rule",
+    "printed": [
+      "+0.919",
+      "+0.324",
+      "+1.514"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_draw_rule",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_draw_rule",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-order",
+    "printed": [
+      "-0.779",
+      "-0.994",
+      "-0.564"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_order",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_order",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-order",
+    "printed": [
+      "+3.592",
+      "+2.899",
+      "+4.284"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_order",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_order",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-real_math",
+    "printed": [
+      "-0.790",
+      "-0.997",
+      "-0.582"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_real_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_real_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-real_math",
+    "printed": [
+      "+1.342",
+      "+0.600",
+      "+2.084"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_real_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_real_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-penalty_math",
+    "printed": [
+      "-0.788",
+      "-0.994",
+      "-0.581"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_penalty_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_penalty_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-penalty_math",
+    "printed": [
+      "+1.342",
+      "+0.599",
+      "+2.084"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_penalty_math",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_penalty_math",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-N-noise_rng",
+    "printed": [
+      "-0.788",
+      "-0.995",
+      "-0.581"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_noise_rng",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "N_noise_rng",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-100-T-noise_rng",
+    "printed": [
+      "+1.342",
+      "+0.599",
+      "+2.084"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_noise_rng",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "100",
+          "cell": "T_noise_rng",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-rate-change",
+    "printed": [
+      "-0.567",
+      "-0.721",
+      "-0.412"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_lr",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_lr",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-interaction",
+    "printed": [
+      "-1.009",
+      "-1.337",
+      "-0.682"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_decay+lr",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_decay+lr",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_decay",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_decay",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_lr",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T_lr",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T",
+          "arm": "position",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "T",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-strength",
+    "printed": [
+      "+0.591",
+      "+0.508",
+      "+0.675"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N",
+          "arm": "position",
+          "strength": "3.0"
+        },
+        "col": "test_correct",
+        "weight": 1,
+        "draw_min": 7,
+        "draw_max": 26
+      },
+      {
+        "file": "mnist/univ_cond/individuals.csv",
+        "where": {
+          "n": "1000",
+          "cell": "N",
+          "arm": "base",
+          "strength": "1.0"
+        },
+        "col": "test_correct",
+        "weight": -1,
+        "draw_min": 7,
+        "draw_max": 26
+      }
+    ],
+    "draws": 20,
+    "seeds": 2
+  },
+  {
+    "key": "a2-endpoint",
+    "printed": [
+      "+0.209",
+      "-0.330",
+      "+0.748"
+    ],
+    "terms": [
+      {
+        "file": "mnist/univ_cond/endpoint_pairs.csv",
+        "where": {
+          "cell": "T",
+          "arm": "spread"
+        },
+        "col": "current_correct",
+        "weight": 1,
+        "draw_min": 1,
+        "draw_max": 6
+      },
+      {
+        "file": "mnist/univ_cond/endpoint_pairs.csv",
+        "where": {
+          "cell": "T",
+          "arm": "base"
+        },
+        "col": "current_correct",
+        "weight": -1,
+        "draw_min": 1,
+        "draw_max": 6
+      },
+      {
+        "file": "mnist/univ_cond/endpoint_pairs.csv",
+        "where": {
+          "cell": "T",
+          "arm": "spread"
+        },
+        "col": "historical_correct",
+        "weight": -1,
+        "draw_min": 1,
+        "draw_max": 6
+      },
+      {
+        "file": "mnist/univ_cond/endpoint_pairs.csv",
+        "where": {
+          "cell": "T",
+          "arm": "base"
+        },
+        "col": "historical_correct",
+        "weight": 1,
+        "draw_min": 1,
+        "draw_max": 6
+      }
+    ],
+    "draws": 6,
+    "seeds": 3
+  }
+]
