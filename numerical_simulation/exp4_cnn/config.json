@@ -1,0 +1,20 @@
+{
+  "dataset":"CIFAR-10","network":"M2","train_n":1000,"weight_seed":1,"epoch":100,
+  "conditions":["original","P"],"methods":{"legacy":[],"top_pair":[4],"all_pair":[1,2,3,4]},
+  "resets":[0,1,2,3,4],"chunk":1000,"independent_blocks":4,
+  "pilot":{"draw":1,"law":"P","weight":"P","n":16000,"seed":827392},
+  "primary_n":128000,"high_n":1280000,"convergence_draw":1,"convergence_law":"P",
+  "seed_rule":"827391+draw","independent_seed":1272914,
+  "gaussian_seed_rule":"seed + 10000000 + 100000*layer + 1000*block; block 0 pooled, 1..4 independent fits",
+  "rough_center_seed_offset":30000000,"rough_center_n":1000,
+  "primary_draws":[1,2,3],"optional_matched_draws":[4,5,6],"optional_base_draws":[1,2,3,4,5,6],
+  "priority":"P1 primary, P1 high, P1 independent, original1, P2, original2, P3, original3, optional matched pairs then base with both laws",
+  "time_budget_s":2400,"optional_rule":"Start optional cases only when measured remaining budget exceeds 1.3 times observed primary case time plus 60 s",
+  "gpu_allocator_limit_bytes":14500000000,"noise_forward":"float32, IEEE matmul and cuDNN; logit CE/hidden loss evaluated in float64; chunk autograd",
+  "moments":"independent pilot-centered float32 Gram, float64 accumulation, population denominator N",
+  "gaussian_n":"same as empirical N for full and each independent block","gaussian_sampler":"empirical preactivation Cholesky when full rank; matched affine transform of preceding empirical active ReLU covariance for layer 4",
+  "uncertainty":"SD of four disjoint block estimates / sqrt(4), each with its own Gaussian fit and draws. Point estimates from pooled real moments and fresh N Gaussian draws.",
+  "gradient":"total excess objective, gradients over all parameters strictly downstream of reset and separately by downstream layer",
+  "psd_counts":"raw and tolerance-adjusted per pre/post full matrix; eigenvalues of symmetric part; tolerance 64*d*eps64*max(abs(eigenvalues)); correlations checked on unique off-diagonal positive-variance pairs",
+  "shape_quantiles":[0,0.05,0.25,0.5,0.75,0.95,1],"agreement_tolerance_abs":1e-9
+}

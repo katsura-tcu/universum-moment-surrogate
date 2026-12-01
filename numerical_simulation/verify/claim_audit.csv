@@ -1,0 +1,16 @@
+exp,quantity,recomputed,published,difference,tolerance
+1,cancellation_count,33.0,33.0,0.0,1e-12
+1,telescoping_max_abs_error,0.0,0.0,0.0,1e-12
+2,cancellation_count,47.0,47.0,0.0,1e-12
+2,telescoping_max_abs_error,0.0,0.0,0.0,1e-12
+2,F3_further_from_D_count,5.0,5.0,0.0,1e-12
+3,cancellation_count,99.0,99.0,0.0,1e-12
+3,telescoping_max_abs_error,0.0,0.0,0.0,1e-12
+3,NB_spearman,0.5198996201844818,0.52,-0.00010037981551824782,0.0005
+5,NB_loss_shape,58.0,58.0,0.0,1e-12
+5,NB_gradient_moment,70.0,70.0,0.0,1e-12
+5,NB_both,10.0,10.0,0.0,1e-12
+5,F2c_loss_shape,19.0,19.0,0.0,1e-12
+5,F2c_gradient_moment,57.0,57.0,0.0,1e-12
+5,F2c_both,0.0,0.0,0.0,1e-12
+4,archived_never_joint_pairs,7253.0,7253.0,0.0,1e-12

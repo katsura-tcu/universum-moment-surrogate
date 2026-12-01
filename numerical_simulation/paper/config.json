@@ -1,0 +1,12 @@
+{
+  "task": "Manuscript revision from archived simulation CSVs",
+  "compute": "CPU rendering and verification only",
+  "trajectory": {"source": "analysis/trajectory_means.csv", "laws": ["F", "W", "B", "P"], "phases": [0, 25, 50, 100]},
+  "endpoint": {"law": "F", "n": 1000, "draws": [7,8,9,10], "model_seed": 1, "N": 1000000, "mc_seed": "100000 + 1000*draw + 10*model_seed + n"},
+  "spread": {"population": "all deduplicated analysis/shape_points.csv weights", "N": 100000, "Ng": 1000000, "mc_seed": 90817},
+  "gradient": {"population": "main NB and F2c endpoints in analysis/gradient_stages.csv", "N": 1000000, "Ng": 65536},
+  "cnn": {"input": "P", "weights": "P", "training_size": 1000, "model_seed": 1, "draw": 1, "N": 1280000, "mc_seed": 827392},
+  "verification": {"mc_seeds": [90818,90819], "N_by_case": {"MNIST_loss": [100000,1000000], "MNIST_gradient": [20000,200000], "CNN": [128000,1280000]}},
+  "retraining": false,
+  "png_dpi": 600
+}

@@ -1,0 +1,106 @@
+{
+  "real_seeds": [
+    90817,
+    90818,
+    90819
+  ],
+  "gaussian_seed_offset": 1000000,
+  "blocks": 10,
+  "chunk": 10000,
+  "gaussian_chunk": 25000,
+  "gpu_allocator_limit_bytes": 4500000000,
+  "convergence_N": [
+    10000,
+    100000,
+    1000000
+  ],
+  "common_random_numbers_across_conditions": true,
+  "representative_pair": [
+    0,
+    1
+  ],
+  "distribution_prefix": 4096,
+  "primary_seed": 90817,
+  "loss_constant": "subtract log(K); raw CE also saved",
+  "smoke_N": 10000,
+  "real_N": 100000,
+  "gaussian_N": 1000000,
+  "ns": [
+    100,
+    1000
+  ],
+  "kinds": [
+    "F",
+    "W",
+    "B",
+    "P"
+  ],
+  "trajectory": "NB",
+  "draws": [
+    7,
+    8
+  ],
+  "init": 1,
+  "phases": [
+    0,
+    10,
+    25,
+    50,
+    75,
+    100
+  ],
+  "formula_kinds": [
+    "G",
+    "P",
+    "F"
+  ],
+  "formula_n": 1000,
+  "formula_pairs": [
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      2
+    ]
+  ],
+  "formula_phases": [
+    0,
+    50,
+    100
+  ],
+  "convergence_points": [
+    [
+      100,
+      "B",
+      "NB",
+      7,
+      1,
+      50
+    ],
+    [
+      1000,
+      "G",
+      "F2c",
+      7,
+      1,
+      100
+    ]
+  ],
+  "hist_points": {
+    "n": 100,
+    "kind": "B",
+    "draw": 7,
+    "init": 1,
+    "phases": [
+      0,
+      50,
+      100
+    ],
+    "pair": [
+      0,
+      1
+    ]
+  }
+}

@@ -97,6 +97,19 @@ Every test endpoint in the inventory has denominator 10,000. `accuracy_pct` is a
 
 The checks pair integer endpoints by draw and initialization, average seeds **within** each draw, then compute the two-sided 95% Student interval across draw means. An extra correct prediction contributes 0.01 pp. Equivalence requires both unrounded interval endpoints strictly inside ±0.2 pp. Directional decisions in the registered sign-flip families also use Holm adjustment. For the four G confirmation tests in Table 4, the check recomputes their exact sign-flip probabilities from the counts and uses the archived probabilities of the other tests in each original family for the adjustment. Published rounded cells are checked at their display precision. Replays and the decomposition identity are checked as integers.
 
+## Fixed-weight numerical simulations
+
+The five experiments cover synthetic ReLU networks, MNIST endpoint losses and training trajectories, CIFAR-10 layerwise errors, and MNIST gradients. Each experiment includes its settings, Monte Carlo seeds, estimates, standard errors and figures. The manuscript figures can be rendered directly from the CSVs on CPU. [Simulation index and results](numerical_simulation/README.md)
+
+```sh
+python numerical_simulation/paper/figures_src/render_numsim_figures.py
+python numerical_simulation/fetch_inputs.py
+python scripts/download_data.py MNIST
+OPENBLAS_NUM_THREADS=1 python numerical_simulation/check_reproduction.py
+```
+
+The fetch command uses the authenticated GitHub CLI to retrieve `fixed-weight-inputs-v1.1.0.tar.gz` from tag `v1.1.0`. It verifies the archive and each of its 99 files before installing them under `outputs/fixed-weight-inputs/`. For an offline installation, pass `--archive PATH` and set `UNIVERSUM_DATA` to an existing data directory containing `MNIST/raw/`. The final command uses CUDA and prints the replayed and archived estimates side by side.
+
 ## License and citation
 
 The code and accompanying release files use the MIT License. The datasets are distributed by their respective providers. See [LICENSE](LICENSE).

@@ -1,0 +1,16 @@
+{
+  "device": "cuda",
+  "allocator_cap_bytes": 7500000000,
+  "blocks": 8,
+  "seeds": [90818, 90819],
+  "seed_design": "Independent per experiment, draw, block, chunk and Gaussian stream via numpy SeedSequence([base, experiment, draw, block, chunk, stream]). The N and 10N runs reuse block prefixes. Both independent seeds run at both sizes.",
+  "toy": {"experiment":1, "rho":[-0.95,0.6,0.95],"matrix":[[1,0],[0,1]],"input_mean":[0,0],"variance":[1,1],"bias":[0.2,-0.35],"output":[[1.2,-0.8,0.4],[-0.6,1.1,-0.5]],"output_bias":[0.1,-0.15,0.05],"N":[100000,1000000],"chunk":2500},
+  "fc": {"experiment":2, "size":1000,"law":"F","phase":100,"init":1,"draws":{"NB":[10],"F2c":[7,8,9,10]},"N":[100000,1000000],"chunk":2500},
+  "grad":{"experiment":5,"size":100,"law":"B","phase":50,"init":1,"trajectory":"NB","draw":7,"N":[20000,200000],"chunk":500,"parameters":["W1","b1","W2","b2"]},
+  "exp3_crosscheck":"Supplement dated after the initial independent run. Export D and C-D already evaluated at the registered grad checkpoint, for independent comparison with exp3_stages/stages.csv. Same seed, N, estimators and reporting rules. No extra condition selection.",
+  "cnn":{"experiment":4,"law":"P","weight":"P","draw":1,"weight_seed":1,"epoch":100,"size":1000,"shape":[32,4,4],"N":[128000,1280000],"chunk":800,"pilot_n":800,"selected_pairs":8704},
+  "pilot": {"N_fc_toy_grad":4000,"N_cnn":6400,"seed":90817,"tolerance_formula_loss":1e-8,"tolerance_formula_gradient_relative":1e-6,"tolerance_direct_loss":1e-7,"tolerance_cnn_pair_abs":1e-10},
+  "gaussian": "Ng=N, independent antithetic standard normals for FC/toy/gradient, iid for CNN. Full estimate with pooled real moments, SE refits each of eight blocks. Gaussian streams reused between pooled and block fits.",
+  "comparison":"Primary = higher N, first seed, compared with published full-precision CSV at its primary N (CNN high). Agreement when absolute delta <= 3*hypot(MC SEs)+1e-9. Descriptive. At 4-draw reference mean use mean of reported SEs (upper bound under shared random numbers). Small net loss sign assessed separately with 1.96 SE.",
+  "replays":{"exp1_toy":"run.py --mode smoke","exp2_fc_decomp":"run.py --mode smoke","exp3_stages":"run.py","exp4_cnn":"experiment.py pilot","exp5_grad":"run.py --smoke","change":"allocator cap only for CNN pilot in isolated mount","compare":"non-timing/non-memory numeric columns in smoke/validation, all stages numeric CSVs, all CNN pilot CSVs except timing; row keys and dimensions checked"}
+}
