@@ -1,0 +1,53 @@
+## Tuned-baseline confirmation (20 draws x 5 seeds, sampled noise only)
+   n          baseline law  base_acc  aux_acc  sup_steps  aux_steps allocation     mean       lo       hi  wins  losses  pairs
+ 100             plain   G   75.8028  76.3585     4000.0    32000.0      heavy   0.5557   0.4175   0.6939    95       5    100
+ 100             plain   P   75.8028  75.6638     4000.0    32000.0      heavy  -0.1390  -0.4980   0.2200    40      60    100
+ 100             plain   F   75.8028  46.6383     4000.0    32000.0      heavy -29.1645 -30.1254 -28.2036     0     100    100
+ 100              base   G   76.6906  77.0173     4000.0    32000.0      heavy   0.3267   0.1905   0.4629    84      16    100
+ 100              base   P   76.6906  76.3367     4000.0    32000.0      heavy  -0.3539  -0.6309  -0.0769    29      70    100
+ 100              base   F   76.6906  59.4661     4000.0    32000.0      heavy -17.2245 -17.9573 -16.4917     0     100    100
+ 100 tuned minus plain   -       NaN      NaN        NaN        NaN        NaN   0.8878   0.6515   1.1241    89      11    100
+1000             plain   G   89.0524  89.5957     2000.0     2000.0        alt   0.5433   0.5135   0.5731   100       0    100
+1000             plain   P   89.0524  90.4486     2000.0     2000.0        alt   1.3962   1.2709   1.5215   100       0    100
+1000             plain   F   89.0524  90.1461     2000.0     2000.0        alt   1.0937   0.8847   1.3027    99       1    100
+1000              base   G   89.9719  90.5142     2000.0     2000.0        alt   0.5423   0.4940   0.5906    98       1    100
+1000              base   P   89.9719  90.7922     2000.0     2000.0        alt   0.8203   0.7257   0.9149    99       1    100
+1000              base   F   89.9719  89.7446     2000.0     2000.0        alt  -0.2273  -0.3338  -0.1208    31      68    100
+1000 tuned minus plain   -       NaN      NaN        NaN        NaN        NaN   0.9195   0.7644   1.0746   100       0    100
+
+## E minus P and P* minus P (sampled noise, MNIST NumPy)
+    n   mean      lo     hi  wins  pairs
+  100 0.0512  0.0061 0.0964    25     40
+  300 0.0675  0.0269 0.1081    26     40
+ 1000 0.0292  0.0028 0.0557    22     40
+ 3000 0.0162 -0.0084 0.0409    22     40
+10000 0.0347  0.0145 0.0550    27     40
+Pstar-P 100 {'mean': np.float64(0.0), 'lo': np.float64(-0.1272), 'hi': np.float64(0.1272), 'wins': 22, 'losses': 18, 'pairs': 40}
+Pstar-P 1000 {'mean': np.float64(-0.0165), 'lo': np.float64(-0.0399), 'hi': np.float64(0.0069), 'wins': 15, 'losses': 24, 'pairs': 40}
+
+## sample-moment CNN, eight conditions
+      dataset    n      law  base_acc  sampled_gain  sg_lo  sg_hi  formula_gain  fg_lo  fg_hi    gap  gap_lo  gap_hi  same_sign  inside_0.2  excl_0
+Fashion-MNIST 1000 Standard    78.679         0.142 -0.545  0.828        -0.090 -1.055  0.875 -0.232  -1.535   1.071      False       False   False
+Fashion-MNIST 1000        P    78.679         0.011 -1.195  1.217         0.139 -0.739  1.017  0.128  -1.428   1.683       True       False   False
+Fashion-MNIST 5000 Standard    84.206         0.038 -0.428  0.505        -0.161 -0.365  0.044 -0.199  -0.726   0.328      False       False   False
+Fashion-MNIST 5000        P    84.206        -0.277 -0.804  0.251        -0.282 -0.851  0.286 -0.006  -0.195   0.184       True        True   False
+     CIFAR-10 1000 Standard    36.754        -1.046 -1.893 -0.198        -1.021 -1.836 -0.205  0.025  -0.949   0.999       True       False   False
+     CIFAR-10 1000        P    36.754        -1.424 -2.068 -0.781        -1.289 -2.034 -0.543  0.136  -0.301   0.572       True       False   False
+     CIFAR-10 5000 Standard    43.501        -1.437 -2.853 -0.020        -0.982 -2.552  0.587  0.454  -0.671   1.580       True       False   False
+     CIFAR-10 5000        P    43.501        -1.317 -2.557 -0.078        -1.610 -2.773 -0.447 -0.293  -0.794   0.208       True       False   False
+same sign 6 | inside 0.2: 1 | excludes 0: 0
+
+## NB full-covariance endpoints, n=1000: loss gaps and gradient errors by draw
+ draw        AD       AB        CD       BC
+    7  0.005257 0.021049 -0.018366 0.002574
+    8  0.003808 0.018657 -0.017605 0.002756
+    9  0.002777 0.018629 -0.018434 0.002582
+   10 -0.000516 0.015912 -0.019006 0.002579
+means: {'AD': 0.0028, 'AB': 0.0186, 'CD': -0.0184} BC 0.0026
+        cosine                 norm_ratio                 relative_l2                
+method       A       B       C          A       B       C           A       B       C
+draw                                                                                 
+7       0.9117  0.9771  0.9763     0.8523  0.8439  0.8217      0.4151  0.2511  0.2658
+8       0.9179  0.9785  0.9778     0.8577  0.8648  0.8413      0.4014  0.2357  0.2502
+9       0.9131  0.9764  0.9756     0.8241  0.8362  0.8138      0.4174  0.2574  0.2728
+10      0.9185  0.9782  0.9774     0.8193  0.8433  0.8211      0.4077  0.2478  0.2630
