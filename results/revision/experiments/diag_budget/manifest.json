@@ -1,0 +1,69 @@
+{
+  "start": "2026-12-15T04:45:40+09:00",
+  "fingerprint": "1553308a471e031e699fec667117f1eabcc9438765584e7b3b92f1bb99de231f",
+  "payload": {
+    "settings": {
+      "parent": "3466ad385c1a28b9eccfd4d1956399b55fe773abf0b02132176b10c1107cf33c",
+      "windows": 5,
+      "timing_sha256": "25074470322ae58574959de263a981b2c29eb9c1bd600806319ef4eb83beb752"
+    },
+    "meta": {
+      "commit": "bca124516e671e8ad9fb5b1fdfa4aae703c281dd",
+      "hashes": {
+        "REPO/src/univ_dense.py": "8f8cd04e6fda6ad4853673ec3db714c364e77470961d9f56a8b7013b82d986ba",
+        "REPO/src/univ_formula.py": "73934cba0e12dbcc27715cb0b57596c2fd72bbbf24afdcad86f9640c6a68042c",
+        "REPO/src/univ_theory.py": "5dcb30e3d2d778d68930a1a4d2da7ee3ad41a67190350d62e5fb687eea6d3a58",
+        "REPO/src/mnist_run.py": "88435c0f2c54226a5027a39194bc13e1ebd5a0b8b07ae41e65beee926bb18c59",
+        "REPO/src/digits.py": "5b000d0ecc83aafd54b1fb57814a71e85530511da82fe3c537187b1f87f3e172",
+        "REPO/results/mnist/univ_dense/individuals.csv": "673377a638eb18959374d1239fc18ffcba8b791814d0022ab1d80de6b12ebe36",
+        "REPO/configs/mnist/draw_hashes.json": "2a08ce768375ccbfe2d8732e01b55b1fe4a9f2d460471ae8240e8a2268788a16",
+        "DATA/MNIST/raw/train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+        "DATA/MNIST/raw/train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c",
+        "DATA/MNIST/raw/t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+        "DATA/MNIST/raw/t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6",
+        "experiments/d2.py": "7c8eaaa41ec4f26e1144d429fe38f1e463871535ad79d508fda511a0e7903a03",
+        "experiments/jobs.py": "3ad2a7c0f5f6bac176d152060f3ac7f364e6884216e55f06bfbae3b6fd2d2575",
+        "experiments/run_diag.py": "e85328ad71bf73424f88a833f70fb0b71f8bdca3b9649fdfb9bdbf9284ea489b",
+        "experiments/run_main.py": "2c49ddbab3edf3f982125172f59ccd2d9198cb64558fdf7e39deb0a4584ffe6c",
+        "experiments/pilot_cdf.py": "77fa8c1b24e57bb2af09347ce26a62be4889a279e89a7249abdba8923c57d810",
+        "experiments/run_timing.py": "2e7f42523b963aaf1848e6945fc7cae03b5a53d5362335f0ea33e09e07e66a5e"
+      },
+      "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "LIB/libscipy_openblas64_-4b78795a.so",
+          "version": "0.3.34.237.2",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "LIB/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "LIB/libscipy_openblas-5f890258.so",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor"
+    }
+  },
+  "redaction": "Original fingerprint and input digests retained for provenance. Paths normalized. Do not use this copy to resume."
+}

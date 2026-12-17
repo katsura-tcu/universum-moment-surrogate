@@ -1,0 +1,360 @@
+{
+  "start": "2026-12-15T04:08:37+09:00",
+  "meta": {
+    "commit": "bca124516e671e8ad9fb5b1fdfa4aae703c281dd",
+    "hashes": {
+      "REPO/src/univ_dense.py": "8f8cd04e6fda6ad4853673ec3db714c364e77470961d9f56a8b7013b82d986ba",
+      "REPO/src/univ_formula.py": "73934cba0e12dbcc27715cb0b57596c2fd72bbbf24afdcad86f9640c6a68042c",
+      "REPO/src/univ_theory.py": "5dcb30e3d2d778d68930a1a4d2da7ee3ad41a67190350d62e5fb687eea6d3a58",
+      "REPO/src/mnist_run.py": "88435c0f2c54226a5027a39194bc13e1ebd5a0b8b07ae41e65beee926bb18c59",
+      "REPO/src/digits.py": "5b000d0ecc83aafd54b1fb57814a71e85530511da82fe3c537187b1f87f3e172",
+      "REPO/results/mnist/univ_dense/individuals.csv": "673377a638eb18959374d1239fc18ffcba8b791814d0022ab1d80de6b12ebe36",
+      "REPO/configs/mnist/draw_hashes.json": "2a08ce768375ccbfe2d8732e01b55b1fe4a9f2d460471ae8240e8a2268788a16",
+      "DATA/MNIST/raw/train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+      "DATA/MNIST/raw/train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c",
+      "DATA/MNIST/raw/t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+      "DATA/MNIST/raw/t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6",
+      "experiments/d2.py": "7c8eaaa41ec4f26e1144d429fe38f1e463871535ad79d508fda511a0e7903a03",
+      "experiments/check_values.py": "e662ba68c7613c519c42b26ae4b7662c8123b96a1282251a22698f4576e64f84"
+    },
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "pools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "LIB/libscipy_openblas64_-4b78795a.so",
+        "version": "0.3.34.237.2",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "LIB/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "LIB/libscipy_openblas-5f890258.so",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor"
+  },
+  "tol": 1e-12,
+  "edges": {
+    "cases": [
+      {
+        "rho": -0.99999999,
+        "cov": -0.11993779152486841,
+        "quad": -0.11993779152486841,
+        "quad_se_bound": 0.0,
+        "abs_diff": 0.0,
+        "zero_mean_kernel_err": 2.7755575615628914e-17,
+        "check": {
+          "sym_abs": 0.0,
+          "diag_abs": 0.0,
+          "mean_CF_abs": 0.0,
+          "eig_min": 0.14533263403885166,
+          "ok": true
+        },
+        "ok": true
+      },
+      {
+        "rho": -0.999999999999,
+        "cov": -0.11993779152486841,
+        "quad": -0.11993779152486841,
+        "quad_se_bound": 0.0,
+        "abs_diff": 0.0,
+        "zero_mean_kernel_err": 2.7755575615628914e-17,
+        "check": {
+          "sym_abs": 0.0,
+          "diag_abs": 0.0,
+          "mean_CF_abs": 0.0,
+          "eig_min": 0.14533263403885166,
+          "ok": true
+        },
+        "ok": true
+      },
+      {
+        "rho": -1.0,
+        "cov": -0.11993779152486841,
+        "quad": -0.11993779152486841,
+        "quad_se_bound": 0.0,
+        "abs_diff": 0.0,
+        "zero_mean_kernel_err": 0.0,
+        "check": {
+          "sym_abs": 0.0,
+          "diag_abs": 0.0,
+          "mean_CF_abs": 0.0,
+          "eig_min": 0.14533263403885166,
+          "ok": true
+        },
+        "ok": true
+      },
+      {
+        "rho": 0.99999999,
+        "cov": 0.273210113787426,
+        "quad": 0.2732101137874261,
+        "quad_se_bound": 3.386607145719987e-14,
+        "abs_diff": 1.1102230246251565e-16,
+        "zero_mean_kernel_err": 1.1102230246251565e-16,
+        "check": {
+          "sym_abs": 0.0,
+          "diag_abs": 0.0,
+          "mean_CF_abs": 0.0,
+          "eig_min": 0.018395846611825015,
+          "ok": true
+        },
+        "ok": true
+      },
+      {
+        "rho": 0.999999999999,
+        "cov": 0.27321011715951604,
+        "quad": 0.27321011715951615,
+        "quad_se_bound": 2.5191035991887892e-14,
+        "abs_diff": 1.1102230246251565e-16,
+        "zero_mean_kernel_err": 0.0,
+        "check": {
+          "sym_abs": 0.0,
+          "diag_abs": 0.0,
+          "mean_CF_abs": 0.0,
+          "eig_min": 0.018395843549288193,
+          "ok": true
+        },
+        "ok": true
+      },
+      {
+        "rho": 1.0,
+        "cov": 0.27321011715985344,
+        "quad": 0.27321011715985344,
+        "quad_se_bound": 2.5181604503457632e-14,
+        "abs_diff": 0.0,
+        "zero_mean_kernel_err": 5.551115123125783e-17,
+        "check": {
+          "sym_abs": 0.0,
+          "diag_abs": 0.0,
+          "mean_CF_abs": 0.0,
+          "eig_min": 0.018395843548981772,
+          "ok": true
+        },
+        "ok": true
+      }
+    ],
+    "independence": {
+      "sym_abs": 0.0,
+      "diag_abs": 0.0,
+      "mean_CF_abs": 0.0,
+      "eig_min": 0.0,
+      "ok": true
+    },
+    "independent_max_abs": 5.551115123125783e-17,
+    "constant_cov_max_abs": 0.0,
+    "constant_gates": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ok": true
+  },
+  "factors": {
+    "P": {
+      "shape": [
+        784
+      ],
+      "rank": 604,
+      "factor_sha256": "875241ee9f276ba65eaace511ff66a5f71a8f7c66d614914697e23eaf11e92bf",
+      "rel_fro": 1.0584616590226845e-16,
+      "max_abs": 2.7755575615628914e-17,
+      "center_max_abs": 2.9346905683347302e-08,
+      "matched": true,
+      "seed": [
+        20261215,
+        8,
+        7,
+        1,
+        0,
+        5
+      ],
+      "endpoints": {
+        "components": 100352,
+        "u0": 0,
+        "u1": 0
+      },
+      "batches": [
+        "64f58e8e63a7b85fda1e9dbfe6c3064bd2bd4c0cc5e196347ef4dda3dafe0ab5",
+        "9b54ee4dedd8a3c0fa2a6048c98eb6dd03e340b862f931176bc959e523146cff"
+      ],
+      "repeatable": true,
+      "changed": true,
+      "ok": true
+    },
+    "F": {
+      "shape": [
+        1000,
+        784
+      ],
+      "rank": 582,
+      "factor_sha256": "32d5ebe9d0adac9e7ed3aeac2be40003e81f2ea22d3d7eaf5becbd613a58b41e",
+      "rel_fro": 1.5407287700991913e-08,
+      "max_abs": 9.20001325122044e-09,
+      "center_max_abs": 2.9346905683347302e-08,
+      "matched": true,
+      "seed": [
+        20261215,
+        8,
+        7,
+        1,
+        1,
+        5
+      ],
+      "endpoints": {
+        "components": 128000,
+        "u0": 0,
+        "u1": 0
+      },
+      "batches": [
+        "c55b5fd1aee38cc7a6d099a1c398af663a01679dd5ebf8bd23947f2e623ad701",
+        "7cb78f35efc73773fd285c2e4f01cf552a551c2e508b4f68217f8e81152506f7"
+      ],
+      "repeatable": true,
+      "changed": true,
+      "ok": true
+    },
+    "F-PCA": {
+      "shape": [
+        784,
+        784
+      ],
+      "rank": 582,
+      "factor_sha256": "c7b2755d5141e59ee15da5ab6bdb8d4f4c9e4b90396cb7971701fd6bf1f19daa",
+      "rel_fro": 3.539870691198013e-08,
+      "max_abs": 8.271982931962185e-09,
+      "center_max_abs": 2.9346905683347302e-08,
+      "matched": true,
+      "seed": [
+        20261215,
+        8,
+        7,
+        1,
+        1,
+        6
+      ],
+      "endpoints": {
+        "components": 100352,
+        "u0": 0,
+        "u1": 0
+      },
+      "batches": [
+        "1a5a90a450be40f86ad84c59ba92c39f62f0de766181fb03e380ac9cc5d3962d",
+        "ae53c8f927f8d99271061f335e30552baed91f0bb38acb908fa81f165dbe76e1"
+      ],
+      "repeatable": true,
+      "changed": true,
+      "ok": true
+    }
+  },
+  "covariance": {
+    "P": {
+      "n": 1000000,
+      "seed": [
+        20261215,
+        8,
+        7,
+        1,
+        0,
+        0
+      ],
+      "weight_hash": "3922bb667826ad7b7b94f26dee8305066b72dd78593fbe944573e2d2cd3cf7af",
+      "matrix": {
+        "sym_abs": 0.0,
+        "diag_abs": 0.0,
+        "mean_CF_abs": 0.0,
+        "eig_min": 9.787410272704141e-05,
+        "ok": true
+      },
+      "errors": {
+        "CF": {
+          "fro": 0.004676990254143844,
+          "rel_fro": 0.17652424370775294,
+          "off_fro": 0.004670234466349721,
+          "off_rel": 0.5336163291414088
+        },
+        "HC": {
+          "fro": 0.00039612781622480706,
+          "rel_fro": 0.014951103032282946,
+          "off_fro": 0.0003062178638019091,
+          "off_rel": 0.034988147506695766
+        }
+      },
+      "seconds": 7.940831011976115,
+      "ok": true
+    },
+    "F": {
+      "n": 1000000,
+      "seed": [
+        20261215,
+        8,
+        7,
+        1,
+        1,
+        0
+      ],
+      "weight_hash": "3373458b7c86e94031170c8f914893c1a6679c0b95723083992e95ed6767e010",
+      "matrix": {
+        "sym_abs": 0.0,
+        "diag_abs": 0.0,
+        "mean_CF_abs": 0.0,
+        "eig_min": 0.004111466030684949,
+        "ok": true
+      },
+      "errors": {
+        "CF": {
+          "fro": 0.2641973554670329,
+          "rel_fro": 0.2868129361194352,
+          "off_fro": 0.2641940461950604,
+          "off_rel": 0.3481605154726503
+        },
+        "HC": {
+          "fro": 0.005190082309746149,
+          "rel_fro": 0.005634358993974039,
+          "off_fro": 0.005018801004814017,
+          "off_rel": 0.006613882371900982
+        }
+      },
+      "seconds": 22.74660157796461,
+      "ok": true
+    }
+  },
+  "endpoint_test": {
+    "adjusted": [
+      4.656612873077393e-10,
+      9.313225746154785e-10,
+      0.5,
+      0.9999999990686774,
+      0.9999999995343387
+    ],
+    "normal": [
+      -6.120756285971941,
+      -6.009353565530744,
+      0.0,
+      6.009353565530744,
+      6.120756285971941
+    ],
+    "ok": true
+  },
+  "end": "2026-12-15T04:09:09+09:00",
+  "ok": true
+}

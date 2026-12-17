@@ -3,8 +3,9 @@ message: "Please cite this software and the accompanying manuscript when using t
 type: software
 title: "When Can a Closed-Form Loss Replace Sampled Universum Noise? Moment Propagation through ReLU Networks"
 authors:
-  - family-names: Katura
-    given-names: Takusige
+  - family-names: Katsura
+    given-names: Takushige
     affiliation: Tokyo City University
 repository-code: "https://github.com/katsura-tcu/universum-moment-surrogate"
 license: MIT
+version: 1.2.0

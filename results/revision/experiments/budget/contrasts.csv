@@ -1,0 +1,7 @@
+panel,left,right,unit,scope,missing,inside_open_02,n,mean,lower,upper
+P,CF,MC50,pp,exploratory contrast added in the revision,0,,20,-0.13449999999999998,-0.16432196889855988,-0.10467803110144007
+P,HC,CF,pp,exploratory contrast added in the revision,0,,20,-0.24575000000000005,-0.2994900672153367,-0.19200993278466336
+P,RQMC64,MC64,pp,exploratory contrast added in the revision,0,,20,-3.5810000000000004,-3.7746242251994544,-3.3873757748005464
+F,CF,MC50,pp,exploratory contrast added in the revision,0,,20,0.46025,0.29667829540910134,0.6238217045908987
+F,HC,CF,pp,exploratory contrast added in the revision,0,,20,0.43600000000000005,0.3498474719432848,0.5221525280567153
+F,RQMC64,MC64,pp,exploratory contrast added in the revision,0,,20,-2.2712499999999998,-2.4090517599146968,-2.1334482400853028

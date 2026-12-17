@@ -1,8 +1,16 @@
 # When Can a Closed-Form Loss Replace Sampled Universum Noise? Moment Propagation through ReLU Networks
 
-**Takusige Katura, Tokyo City University.** Manuscript under submission, 2026.
+**Takushige Katsura, Tokyo City University.** Manuscript under review, 2026. Releases up to v1.1.0 spell the name Takusige Katura.
 
-Replacing sampled-noise training with the closed-form surrogate left MNIST test accuracy within 0.15 percentage points (pp) of sampled training in all **20** independent-pixel conditions of the plain NumPy network. In the PyTorch fully connected confirmation on MNIST, Fashion-MNIST and CIFAR-10 (18 fresh training draws), the gains over supervised training had the same sign for both methods in all **12** conditions. This repository contains the training and diagnostic code, draw and initialization seeds, final test counts, wall-clock measurements, fixed-weight numerical simulations and plot inputs behind these results. The paper-to-code index below follows the numbering of the revised manuscript (Tables 1–4, A1–A7, Figures 1–5, Supplementary Sections 1–9).
+## Revision results
+
+[Table 7, Tables S21–S22 and learning curves](results/revision/README.md) · [How to reproduce the results](REPRODUCE.md) · [Design and data dictionary](configs/revision/protocol.md)
+
+The revision compares two changes to the auxiliary step on 1,000 MNIST images. The result files include both matched-update and matched-time comparisons, the fixed-weight diagnostics and the sensitivity analysis. The raw records behind them (`revision-raw.zip`, 339 MB) are attached to the [v1.2.0 release](https://github.com/katsura-tcu/universum-moment-surrogate/releases/tag/v1.2.0).
+
+## Original study
+
+Replacing sampled-noise training with the closed-form surrogate left MNIST test accuracy within 0.15 percentage points (pp) of sampled training in all **20** independent-pixel conditions of the plain NumPy network. In the PyTorch fully connected confirmation on MNIST, Fashion-MNIST and CIFAR-10 (18 fresh training draws), the gains over supervised training had the same sign for both methods in all **12** conditions. This repository contains the training and diagnostic code, draw and initialization seeds, final test counts, wall-clock measurements, fixed-weight numerical simulations and plot inputs behind these results. The paper-to-code index below follows the original study numbering. In the revised article, original Tables 1–4 are Tables 3–6 and Figures 1–5 are Figures 2–6. Identify appendix results by subject. The CNN position and propagation tables are A4–A5 and the observational contrasts are A6. Supplementary Sections 1–9 retain their numbers.
 
 ## Reproduce the results from the logs
 
@@ -127,4 +135,4 @@ The fetch command uses the authenticated GitHub CLI to retrieve `fixed-weight-in
 
 The code and accompanying release files use the MIT License. The datasets are distributed by their respective providers. See [LICENSE](LICENSE).
 
-**Suggested citation.** Katura, Takusige (2026). *When Can a Closed-Form Loss Replace Sampled Universum Noise? Moment Propagation through ReLU Networks*. Manuscript under submission, Tokyo City University. Accompanying code, seeds and run logs. [Repository](https://github.com/katsura-tcu/universum-moment-surrogate) · [Machine-readable citation](CITATION.cff)
+**Suggested citation.** Katsura, Takushige (2026). *When Can a Closed-Form Loss Replace Sampled Universum Noise? Moment Propagation through ReLU Networks*. Manuscript under review, Tokyo City University. Accompanying code, seeds and run logs. [Repository](https://github.com/katsura-tcu/universum-moment-surrogate) · [Machine-readable citation](CITATION.cff)

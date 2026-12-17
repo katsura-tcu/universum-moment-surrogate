@@ -1,0 +1,100 @@
+study,condition,draws,inits,sampled_gain,other_gain,gap,lower,upper,equivalent,same_sign,signs,holm25,source
+plain,100/G,20,2,0.43975,0.44025,0.0005,-0.020918875959889102,0.021918875959889103,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,100/M,20,2,0.17675,0.19575,0.019,-0.023268832218923802,0.061268832218923805,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,100/S,20,2,0.478,0.474,-0.004,-0.023572558144140266,0.015572558144140266,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,100/P,20,2,0.3745,0.3845,0.01,-0.039471766527725584,0.05947176652772559,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+F,100/F,20,2,-11.91925,-11.00325,0.916,0.2414050192653232,1.5905949807346769,False,True,-/-,0.16199111938476562,results/mnist/univ_formula/individuals.csv
+W,100/W,20,2,-3.4525,-2.7655,0.687,0.6143787481852986,0.7596212518147015,False,True,-/-,,results/mnist/univ_formula/individuals.csv
+B,100/B,20,2,-9.56925,-6.5795,2.98975,2.556564489083616,3.4229355109163837,False,True,-/-,,results/mnist/univ_formula/individuals.csv
+PW,100/PW,20,2,0.49075,0.42475,-0.066,-0.10494730057928539,-0.027052699420714615,True,True,+/+,,results/mnist/univ_formula/individuals.csv
+plain,300/G,20,2,0.43125,0.42,-0.01125,-0.029004623148833623,0.0065046231488336236,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,300/M,20,2,0.84775,0.7945,-0.05325,-0.0882423244453584,-0.018257675554641604,True,True,+/+,0.0289306640625,results/mnist/univ_formula/individuals.csv
+plain,300/S,20,2,0.45775,0.44725,-0.0105,-0.03061430562222244,0.009614305622222442,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,300/P,20,2,1.15175,1.05875,-0.093,-0.12850031713593377,-0.057499682864066225,True,True,+/+,0.00130462646484375,results/mnist/univ_formula/individuals.csv
+F,300/F,20,2,-4.99525,-4.185,0.81025,0.4723337432149054,1.1481662567850948,False,True,-/-,0.002780914306640625,results/mnist/univ_formula/individuals.csv
+W,300/W,20,2,-2.50375,-1.617,0.88675,0.7777172994725072,0.9957827005274928,False,True,-/-,,results/mnist/univ_formula/individuals.csv
+B,300/B,20,2,-2.5675,-1.32625,1.24125,1.0088991795541637,1.4736008204458362,False,True,-/-,,results/mnist/univ_formula/individuals.csv
+PW,300/PW,20,2,1.066,0.96625,-0.09975,-0.1353239156930071,-0.0641760843069929,True,True,+/+,,results/mnist/univ_formula/individuals.csv
+plain,1000/G,20,2,0.5535,0.54225,-0.01125,-0.03140688774595285,0.008906887745952847,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,1000/M,20,2,1.2145,1.161,-0.0535,-0.07828942168014766,-0.028710578319852346,True,True,+/+,0.003047943115234375,results/mnist/univ_formula/individuals.csv
+plain,1000/S,20,2,0.578,0.56475,-0.01325,-0.031680046530729235,0.005180046530729234,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,1000/P,20,2,1.492,1.35,-0.142,-0.1755897843331677,-0.10841021566683229,True,True,+/+,0.0001316070556640625,results/mnist/univ_formula/individuals.csv
+F,1000/F,20,2,0.27275,-0.21125,-0.484,-0.6449610057677637,-0.3230389942322362,False,False,+/-,0.0003204345703125,results/mnist/univ_formula/individuals.csv
+W,1000/W,20,2,0.05825,-0.1095,-0.16775,-0.2558897249434844,-0.0796102750565156,False,False,+/-,,results/mnist/univ_formula/individuals.csv
+B,1000/B,20,2,0.409,0.83525,0.42625,0.3198484782500385,0.5326515217499616,False,True,+/+,,results/mnist/univ_formula/individuals.csv
+PW,1000/PW,20,2,1.38475,1.313,-0.07175,-0.09774454230567158,-0.045755457694328414,True,True,+/+,,results/mnist/univ_formula/individuals.csv
+plain,3000/G,20,2,0.39875,0.38275,-0.016,-0.03623857940254263,0.004238579402542634,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,3000/M,20,2,0.96125,0.9015,-0.05975,-0.08386015440686631,-0.035639845593133684,True,True,+/+,0.00034332275390625,results/mnist/univ_formula/individuals.csv
+plain,3000/S,20,2,0.41675,0.40175,-0.015,-0.03472510437009264,0.004725104370092638,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,3000/P,20,2,1.16425,1.06325,-0.101,-0.12626730350104734,-0.07573269649895267,True,True,+/+,0.00025177001953125,results/mnist/univ_formula/individuals.csv
+F,3000/F,20,2,0.716,0.07275,-0.64325,-0.7113527829351255,-0.5751472170648745,False,True,+/+,4.76837158203125e-05,results/mnist/univ_formula/individuals.csv
+W,3000/W,20,2,0.415,-0.0875,-0.5025,-0.5790137451103496,-0.42598625488965025,False,False,+/-,,results/mnist/univ_formula/individuals.csv
+B,3000/B,20,2,0.43625,0.61825,0.182,0.1277681181963266,0.23623188180367338,False,True,+/+,,results/mnist/univ_formula/individuals.csv
+PW,3000/PW,20,2,1.1275,1.04825,-0.07925,-0.10807311073101872,-0.05042688926898128,True,True,+/+,,results/mnist/univ_formula/individuals.csv
+plain,10000/G,20,2,0.09325,0.08975,-0.0035,-0.02184894194314829,0.01484894194314829,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,10000/M,20,2,0.16225,0.13925,-0.023,-0.04944657394156686,0.003446573941566857,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,10000/S,20,2,0.09675,0.09225,-0.0045,-0.022640424468979937,0.013640424468979936,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+plain,10000/P,20,2,0.2225,0.206,-0.0165,-0.037376468881103755,0.004376468881103754,True,True,+/+,1,results/mnist/univ_formula/individuals.csv
+F,10000/F,20,2,-1.00125,-1.51775,-0.5165,-0.5918851944242197,-0.44111480557578014,False,True,-/-,4.76837158203125e-05,results/mnist/univ_formula/individuals.csv
+W,10000/W,20,2,-0.794,-1.1085,-0.3145,-0.36803386704166624,-0.26096613295833376,False,True,-/-,,results/mnist/univ_formula/individuals.csv
+B,10000/B,20,2,-0.43825,-0.3065,0.13175,0.09601603179731409,0.1674839682026859,True,True,-/-,,results/mnist/univ_formula/individuals.csv
+PW,10000/PW,20,2,0.2715,0.233,-0.0385,-0.0619880023419874,-0.015011997658012602,True,True,+/+,,results/mnist/univ_formula/individuals.csv
+pilot,MNIST/1000/original,6,3,-0.5605555555555556,0.6355555555555555,1.1961111111111111,-0.488537892490996,2.880760114713218,False,False,-/+,,results/bridge/formula_more/historical_individuals.csv
+pilot,MNIST/1000/P,6,3,0.5705555555555556,0.625,0.05444444444444444,-0.0736395786536162,0.18252846754250507,True,True,+/+,,results/bridge/formula_more/historical_individuals.csv
+pilot,MNIST/5000/original,6,3,0.45611111111111113,0.3477777777777778,-0.10833333333333334,-0.3827941382157513,0.16612747154908464,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv
+pilot,MNIST/5000/P,6,3,-0.17055555555555554,-0.19944444444444445,-0.028888888888888888,-0.07322906831938991,0.015451290541612137,True,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+pilot,Fashion-MNIST/1000/original,6,3,0.3383333333333333,0.24944444444444444,-0.08888888888888889,-0.30718570328964817,0.12940792551187041,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv
+pilot,Fashion-MNIST/1000/P,6,3,-0.28444444444444444,-0.20833333333333334,0.07611111111111112,-0.07701568469560983,0.22923790691783208,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+pilot,Fashion-MNIST/5000/original,6,3,-0.16666666666666666,-0.26055555555555554,-0.09388888888888888,-0.3994844884974932,0.2117067107197154,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+pilot,Fashion-MNIST/5000/P,6,3,-0.1411111111111111,-0.24388888888888888,-0.10277777777777777,-0.3112306349785447,0.10567507942298915,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+pilot,CIFAR-10/1000/original,6,3,0.47,0.49333333333333335,0.023333333333333334,-0.23706396092738993,0.2837306275940566,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv
+pilot,CIFAR-10/1000/P,6,3,-0.7322222222222222,-0.7561111111111111,-0.02388888888888889,-0.26789030236545625,0.22011252458767844,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+pilot,CIFAR-10/5000/original,6,3,1.7016666666666667,1.933888888888889,0.23222222222222222,-0.776771726540295,1.2412161709847394,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv
+pilot,CIFAR-10/5000/P,6,3,-0.72,-0.5183333333333333,0.20166666666666666,-0.230431015378743,0.6337643487120763,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+confirm,MNIST/1000/original,18,3,0.5631481481481482,0.5762962962962963,0.013148148148148148,-0.25765283702413877,0.28394913332043503,False,True,+/+,,results/bridge/formula_more/new_individuals.csv
+confirm,MNIST/1000/P,18,3,0.5224074074074074,0.605925925925926,0.08351851851851852,-0.01688126966409692,0.18391830670113396,True,True,+/+,,results/bridge/formula_more/new_individuals.csv
+confirm,MNIST/5000/original,18,3,0.0661111111111111,0.12962962962962962,0.06351851851851852,-0.2725045002352553,0.39954153727229236,False,True,+/+,,results/bridge/formula_more/new_individuals.csv
+confirm,MNIST/5000/P,18,3,-0.15203703703703703,-0.2025925925925926,-0.050555555555555555,-0.07946427124090077,-0.021646839870210342,True,True,-/-,,results/bridge/formula_more/new_individuals.csv
+confirm,Fashion-MNIST/1000/original,18,3,-0.16555555555555557,-0.0025925925925925925,0.16296296296296298,-0.2547328542614913,0.5806587801874172,False,True,-/-,,results/bridge/formula_more/new_individuals.csv
+confirm,Fashion-MNIST/1000/P,18,3,-0.18388888888888888,-0.1688888888888889,0.015,-0.04069655086007202,0.07069655086007201,True,True,-/-,,results/bridge/formula_more/new_individuals.csv
+confirm,Fashion-MNIST/5000/original,18,3,-0.21166666666666667,-0.2824074074074074,-0.07074074074074074,-0.2138111708549803,0.07232968937349882,False,True,-/-,,results/bridge/formula_more/new_individuals.csv
+confirm,Fashion-MNIST/5000/P,18,3,-0.14407407407407408,-0.09129629629629629,0.05277777777777778,-0.04078343450331751,0.14633899005887308,True,True,-/-,,results/bridge/formula_more/new_individuals.csv
+confirm,CIFAR-10/1000/original,18,3,0.7418518518518519,0.5701851851851852,-0.17166666666666666,-0.3253669136227241,-0.01796641971060922,False,True,+/+,,results/bridge/formula_more/new_individuals.csv
+confirm,CIFAR-10/1000/P,18,3,-0.8268518518518518,-0.6674074074074074,0.15944444444444444,0.08525804844591897,0.23363084044296992,False,True,-/-,,results/bridge/formula_more/new_individuals.csv
+confirm,CIFAR-10/5000/original,18,3,1.092962962962963,1.125,0.03203703703703704,-0.46393744723340885,0.528011521307483,False,True,+/+,,results/bridge/formula_more/new_individuals.csv
+confirm,CIFAR-10/5000/P,18,3,-1.5816666666666668,-1.4388888888888889,0.14277777777777778,-0.18576339159083183,0.4713189471463874,False,True,-/-,,results/bridge/formula_more/new_individuals.csv
+pool,MNIST/1000/original,24,3,0.2822222222222222,0.5911111111111111,0.3088888888888889,-0.12445788157568655,0.7422356593534642,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,MNIST/1000/P,24,3,0.5344444444444445,0.6106944444444444,0.07625,-0.0010733745315849308,0.15357337453158493,True,True,+/+,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,MNIST/5000/original,24,3,0.16361111111111112,0.18416666666666667,0.020555555555555556,-0.23214099479209366,0.27325210590320476,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,MNIST/5000/P,24,3,-0.15666666666666668,-0.20180555555555554,-0.04513888888888889,-0.06818128663111277,-0.022096491146665013,True,True,-/-,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,Fashion-MNIST/1000/original,24,3,-0.03958333333333333,0.06041666666666667,0.1,-0.21123993543504901,0.411239935435049,False,False,-/+,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,Fashion-MNIST/1000/P,24,3,-0.20902777777777778,-0.17875,0.03027777777777778,-0.020798305417897865,0.08135386097345343,True,True,-/-,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,Fashion-MNIST/5000/original,24,3,-0.20041666666666666,-0.27694444444444444,-0.07652777777777778,-0.19575134460919508,0.042695789053639535,True,True,-/-,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,Fashion-MNIST/5000/P,24,3,-0.14333333333333334,-0.12944444444444445,0.013888888888888888,-0.07000769648059688,0.09778547425837467,True,True,-/-,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,CIFAR-10/1000/original,24,3,0.6738888888888889,0.5509722222222222,-0.12291666666666666,-0.25059951020068927,0.004766176867355934,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,CIFAR-10/1000/P,24,3,-0.8031944444444444,-0.6895833333333333,0.11361111111111111,0.03486422205474142,0.19235800016748078,True,True,-/-,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,CIFAR-10/5000/original,24,3,1.2451388888888888,1.3272222222222223,0.08208333333333333,-0.3281924086067002,0.49235907527336686,False,True,+/+,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+pool,CIFAR-10/5000/P,24,3,-1.36625,-1.20875,0.1575,-0.09590987744446741,0.4109098774444674,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv | results/bridge/formula_more/new_individuals.csv
+CNNsample,Fashion-MNIST/1000/original,6,3,0.14166666666666666,-0.09,-0.23166666666666666,-1.5347386923266781,1.0714053589933448,False,False,+/-,,results/bridge/formula/results.csv
+CNNsample,Fashion-MNIST/1000/P,6,3,0.011111111111111112,0.1388888888888889,0.12777777777777777,-1.427793868999734,1.6833494245552896,False,True,+/+,,results/bridge/formula/results.csv
+CNNsample,Fashion-MNIST/5000/original,6,3,0.03833333333333333,-0.16055555555555556,-0.1988888888888889,-0.72615956699353,0.32838178921575223,False,False,+/-,,results/bridge/formula/results.csv
+CNNsample,Fashion-MNIST/5000/P,6,3,-0.27666666666666667,-0.2822222222222222,-0.005555555555555556,-0.19541888728149628,0.18430777617038516,True,True,-/-,,results/bridge/formula/results.csv
+CNNsample,CIFAR-10/1000/original,6,3,-1.0455555555555556,-1.0205555555555557,0.025,-0.9493746031255239,0.999374603125524,False,True,-/-,,results/bridge/formula/results.csv
+CNNsample,CIFAR-10/1000/P,6,3,-1.4244444444444444,-1.288888888888889,0.13555555555555557,-0.3008081833296088,0.5719192944407199,False,True,-/-,,results/bridge/formula/results.csv
+CNNsample,CIFAR-10/5000/original,6,3,-1.4366666666666668,-0.9822222222222222,0.45444444444444443,-0.6714688055386564,1.5803576944275453,False,True,-/-,,results/bridge/formula/results.csv
+CNNsample,CIFAR-10/5000/P,6,3,-1.3172222222222223,-1.61,-0.2927777777777778,-0.7938979982932436,0.20834244273768798,False,True,-/-,,results/bridge/formula/results.csv
+CNNclosed,original,6,3,-1.0455555555555556,-1.2522222222222221,-0.20666666666666667,-0.736467123783075,0.32313379044974166,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+CNNclosed,P,6,3,-1.4244444444444444,-1.9383333333333332,-0.5138888888888888,-0.984738364844101,-0.043039412933676635,False,True,-/-,,results/bridge/formula_more/historical_individuals.csv
+E,100,20,2,,,0.05125,0.006091587573709582,0.09640841242629042,True,,,,results/mnist/univ/results.csv
+E,300,20,2,,,0.0675,0.026851605532662817,0.10814839446733719,True,,,,results/mnist/univ/results.csv
+E,1000,20,2,,,0.02925,0.0027503529531312347,0.05574964704686877,True,,,,results/mnist/univ/results.csv
+E,3000,20,2,,,0.01625,-0.008408572043479872,0.04090857204347988,True,,,,results/mnist/univ/results.csv
+E,10000,20,2,,,0.03475,0.014527447490594297,0.054972552509405706,True,,,,results/mnist/univ/results.csv
+Pstar,100,20,2,,,0.0,-0.12722310043502155,0.12722310043502155,True,,,,results/mnist/univ/results.csv
+Pstar,1000,20,2,,,-0.0165,-0.039926569997573214,0.0069265699975732155,True,,,,results/mnist/univ/results.csv
+large,100/F,20,2,,,-0.0575,-0.16824331441677562,0.05324331441677561,True,,,,results/mnist/univ_dense/individuals.csv
+large,100/W,20,2,,,-0.041,-0.06562026437621563,-0.016379735623784378,True,,,,results/mnist/univ_dense/individuals.csv
+large,100/B,20,2,,,-0.1065,-0.2012964063404068,-0.011703593659593212,False,,,,results/mnist/univ_dense/individuals.csv
+large,300/B,20,2,,,-0.02775,-0.07555356273403399,0.020053562734033987,True,,,,results/mnist/univ_dense/individuals.csv
+large,1000/B,20,2,,,0.01175,-0.013445055168108663,0.03694505516810866,True,,,,results/mnist/univ_dense/individuals.csv
+large,3000/B,20,2,,,0.00625,-0.02476553864128818,0.037265538641288176,True,,,,results/mnist/univ_dense/individuals.csv

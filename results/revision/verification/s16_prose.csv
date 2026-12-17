@@ -1,0 +1,4 @@
+case,tex_line,tex_value,tex_se,value,mc_se,N,seed,display_match,same_as_report_reference,source
+NB_d10,580,-0.000516,,-0.000515603096943068,0.0001928048751924181,1000000,111010,True,False,exp5_grad/losses.csv + paper/endpoint_gaps.csv
+grad,583,0.915,,0.9152952383097501,0.0003188256462004835,1000000,107110,True,True,exp5_grad/gradients.csv
+cnn,596,0.778,0.032,0.7775459412255686,0.031916892986687345,1280000,827392,True,True,exp4_cnn/local.csv

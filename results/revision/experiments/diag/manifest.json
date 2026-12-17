@@ -1,0 +1,1400 @@
+{
+  "start": "2026-12-15T04:38:14+09:00",
+  "fingerprint": "3466ad385c1a28b9eccfd4d1956399b55fe773abf0b02132176b10c1107cf33c",
+  "payload": {
+    "settings": {
+      "full": true,
+      "hashes": {
+        "d09_i1_SUP": "b6112b6278521708e28962f241f5df5306c0e613a426620f1600ce44b2fea816",
+        "d09_i2_SUP": "9c8ee7c7057dd7b41a0368e39ab3ee2572d4bffe7e4db28a118982cbcc823066",
+        "d12_i1_SUP": "9f9dd78972b8b72234838e68b1da59ee74c5d2e6e6a2f2346330d063520fcf0f",
+        "d12_i2_SUP": "7c544842afe7874ca90791510e1da4c50cee23bfc587d7abe0aec2553e963240",
+        "d13_i1_SUP": "155a09e8cca1e192f2ba9dcfde032b54dc191e76020cfc0fb0aa40ebbc2b6f19",
+        "d13_i2_SUP": "2a018f6df3d40d97ec1dfc63290a2d466e61092a67ac23ac8eed9685875d294b",
+        "d16_i1_SUP": "2c3e7111375438960e10efa55c6019e061934089606ecc2cae805a30fc38d164",
+        "d16_i2_SUP": "e6908bfd739777bee509a8165f8d95b7014cc34f7bcb05a729651c5422208e8a",
+        "d09_i1_P-MC50": "2c24061239d0a2875d437ead5e8353c246bb4e54a415533720a32a7dcb8e1e5f",
+        "d09_i2_P-MC50": "24eed71254b9e436e3e22364cdfbe23b0ff8c03adc0dc6c4a2159782931ccddb",
+        "d12_i1_P-MC50": "044a31908f6ddee00e72d27ce737a1ba1d351e95105e3e02d863b05234e1744a",
+        "d12_i2_P-MC50": "272753e87a1391b019debe4943319afee1b47a3d56526ea3b0f8c1cdd937bc64",
+        "d13_i1_P-MC50": "5f38b3d6689ee5bdf023ccdde9d60e459f4ef9a3827cada36c25e1ff69a78e20",
+        "d13_i2_P-MC50": "1ed344aead5abdf212a814c01d7d2e98d16e7927de6b9787a0b35ec1693ba680",
+        "d16_i1_P-MC50": "a6271398643aca3f17aad9104c64ac01e771ec2caaef942422d922318f9a97a4",
+        "d16_i2_P-MC50": "a81ba4f76ff8c6bf8ca060cbc02b0a484a5f827ad8ab07b3d00c4469e13738d2",
+        "d09_i1_P-CF": "7ca759e9aec291f1a5893ecf03c4a510795dad8f36f92534009147e778faa3fd",
+        "d09_i2_P-CF": "e9897221170d211452978d3adf244cb0efa376b2ce0bacbd27b97f1bc80cc6f5",
+        "d12_i1_P-CF": "b885dce9dc534e57cff39187482d0d7bf14713607a474943d64742979b6b2683",
+        "d12_i2_P-CF": "c8f4c5c00f78823287b42135757a53247cb6a2c878ad98897f74f5c6fd910922",
+        "d13_i1_P-CF": "c20c549e9cfd05049f2d8656a05df1b0ce9043ec1555be5e610954fc555e46e8",
+        "d13_i2_P-CF": "7ec9bf19687bd9b91550d77b9a87f80f42730d1003a672faaeaa6c05db1e5c90",
+        "d16_i1_P-CF": "61d4f1a281f46d91dea1e4f2796983653c34d1eac77f05dd342113fc57f82c54",
+        "d16_i2_P-CF": "480c93cb2ef12768b932cf454cab296f1c91e2ecd80db9210b17469c54007312",
+        "d09_i1_P-HC": "536098077d4e1c412e55c048bfac4f434baa61d26494a1b6a85274914bc8963c",
+        "d09_i2_P-HC": "32ef7589013ecd42469de84fc3f5d9bd6f0c237d2b210e354bb71b31c944b760",
+        "d12_i1_P-HC": "0385b74d6cf4f103a26811dca3118a88282d56233b4d3e5e3c98708f04a495e5",
+        "d12_i2_P-HC": "75c041185b76c73a4fd6baf53c08e28f4a6f649b597e2582c2e79d681d569d41",
+        "d13_i1_P-HC": "55184a2c4b0bddc8c004f3c58e20f47516129535188b114c4304a15d6962df46",
+        "d13_i2_P-HC": "7d2db7aa1d7c61ba774175ccd8e54272ef55db9547134428b35fd6a11d8f0ff4",
+        "d16_i1_P-HC": "626820c38709995d706af0ffcb2c8ce79d6213048b1209f7109673dcd03a57fd",
+        "d16_i2_P-HC": "c24307b4b64acd844fe50be1949655f03c4ddc9b9e74dd58b21415a982e932c0",
+        "d09_i1_P-MC64": "d12e8ea53eaff02b60bb5b451919e284f195cb48db8428478bdf0ee43bba20fd",
+        "d09_i2_P-MC64": "f899dffb120c0e26b930f458b70086749c85126a39f04460d259a7962f3aa50f",
+        "d12_i1_P-MC64": "41fae3fb3584468a9e114bae55d98a88bb884b3aeede6560c8bd5d9ea30a8b19",
+        "d12_i2_P-MC64": "a2a0698a059e35869b1bec4169726040547e369f10bce5800b83e4592441dff0",
+        "d13_i1_P-MC64": "183229a245dc079a6f4231f096ad3158453d5c44e55bc9fe8ad955fa7207a1db",
+        "d13_i2_P-MC64": "57d4eec48f4be27480eddcc346f87f3aaacc2102e65494f27e8c012aaa09679d",
+        "d16_i1_P-MC64": "76f2716b15aa8f68d8367dbed6cc746b7879c362cd11effd185c3a7c6a2e5c45",
+        "d16_i2_P-MC64": "39114195227941d41c45130a8395dc175d48bf5687968c4c6c85b29a44686b71",
+        "d09_i1_P-RQMC64": "a918e0e0f0f06687de17f635ecd104af1ffcea5855c54e879451ecce555df387",
+        "d09_i2_P-RQMC64": "f14a9e2577d1bb586cd03c26fd565cc6c2fd5ae62261a6d954f52b2fa2af9835",
+        "d12_i1_P-RQMC64": "bba589a8e08ad90e96e7bdc23fbf22e217fb45bef17d71e80c97d005f4b803b6",
+        "d12_i2_P-RQMC64": "9accedae60df97cdadbb7908ff61ce6b82cd5839e7c59d736bd3fc8ee3cf1365",
+        "d13_i1_P-RQMC64": "615c23014c63ccaf2f82c3b2e72b0c48bbe97b55fbb8dba96b29ffe3c0b048b9",
+        "d13_i2_P-RQMC64": "50a3a1d905b0c77cf8e0a5dc65a687c0627b880d8bf0368bfeb091bd9c2db393",
+        "d16_i1_P-RQMC64": "1908f9228617aeb8f72def451b4c3399f2784109716a6203b81307767c95e465",
+        "d16_i2_P-RQMC64": "2651d53c4af0940ba5c98dedc80f83b7f9edd97e5cb7eb00b9b4d57b0cd0c6a0",
+        "d09_i1_F-MC50": "6e04d1aeb3d4622f114a6672ebe9fac3fe0ae5a97e54036945ab887b59f6be0d",
+        "d09_i2_F-MC50": "ec23ddf7d8459e3e81bf83fb53668ccf05cda6c3681b0983851ffb90179c3a04",
+        "d12_i1_F-MC50": "9f59c3d35c62851546fd7709d61190ccb18734717b426ffb6b423725a70c1b20",
+        "d12_i2_F-MC50": "490cbc260c3cc58bc4ca1db5822ccfd3d07a634959510ad37c6de12bb32ae90e",
+        "d13_i1_F-MC50": "be6e9e40ecdf4358074f8948de44950357d49d7ae4f05098969255766e0db77c",
+        "d13_i2_F-MC50": "66182242c3cdc28fcca90ce06af729ac9dc5f384e67e7969301aff5f17898320",
+        "d16_i1_F-MC50": "26344e9d534d47e6cd70dd9c91ab22345099dda7710248c1e53bbc5407f29b10",
+        "d16_i2_F-MC50": "cde4b954005284f992e331380f4d9e4aab0f40fdbd46b0e31b6d3255f139f0e9",
+        "d09_i1_F-CF": "ac9c049a9ab50cb89387a7a4ae5b9c5a0ab14a06a8a3c2c078f7e1d134871f9d",
+        "d09_i2_F-CF": "9b4dc9db619fb074d543d51555f7087948f4ba0ee1e576af04b46d787557c47d",
+        "d12_i1_F-CF": "c9686784ee8dd64e328250b57d9ca0d64370a52474a99541873ada4291a52be0",
+        "d12_i2_F-CF": "63ee1704a85df1417b406feb2240c38c9a0911bd6a28d4a1092507817dc14da5",
+        "d13_i1_F-CF": "61a8751184f1a1152d56fc468c53f04c3d8685d450d7f7c30e0b3527146db320",
+        "d13_i2_F-CF": "bdea7e896ed704f2d026a6fe75d46641e82018be3cb766215240287443fd89af",
+        "d16_i1_F-CF": "13ec293d0882fd48f3d4c72c2159d18d3e97c8dd93309874fc36f03de2293144",
+        "d16_i2_F-CF": "741d75e91ed80993ac7499e2e88ab834b8d8e40af757b423bcacc19c032e608c",
+        "d09_i1_F-HC": "2cbb3d3d519764280e2ffbbe777ed66dac330758f968caea970a07ff58a1f927",
+        "d09_i2_F-HC": "50d2c740ffe4907c8f0e69b8a3d87773469c81dfdb1a9782646401d61aa6bad9",
+        "d12_i1_F-HC": "3018d7e0214296b2ce81e04cce06aee60cbc721e162ed0a23df3a2a12bde2e9c",
+        "d12_i2_F-HC": "5809dddce624769cdde976b83da7fc4ed3a6872201a9616c023ffb2bf2d5f17d",
+        "d13_i1_F-HC": "fe25d50ec814a6bb299189946d6a73a33928d8844396101967c9b87c9c2031b2",
+        "d13_i2_F-HC": "798782c5be0c2ddd7c3bcb12e7776d177c02dccb7c06b2f69a2d44880856f0f7",
+        "d16_i1_F-HC": "2eb7b8a901d68717a0bff0231e1f4c2b114ffbfde5f6f162d3b500d3f436d401",
+        "d16_i2_F-HC": "714c505e6108fe04c8d7a1af6abec3d3ad7a7478e6fcf1ff2add91d32b5c75bd",
+        "d09_i1_F-MC64": "77e99697e14c6cae5a7f560e923df488712c40bc09bd9ec2cc79d1b33e23aefc",
+        "d09_i2_F-MC64": "c8284794528690ed731bfecab361b64f88f218ae21ed00d3e0988ec07d1c0d6d",
+        "d12_i1_F-MC64": "5b153300bbaa6fa6a18f72efc8b5140d23aba4de48a736c54c7a1763a720197e",
+        "d12_i2_F-MC64": "38556227215330a58e0ea2fc467a5de0ab9962d286cf588b4dca679cd75f996f",
+        "d13_i1_F-MC64": "ffba20999ce33331c577e8f87b22469d52cc5127d8d51275aa413df4f28170ee",
+        "d13_i2_F-MC64": "2206925155e03302377eaf48fbe791afea7376d3aac7bb14aac29a939d6e1c31",
+        "d16_i1_F-MC64": "c768a6db0dbfe27cea1e79da11777a715ca0452d6c7a201663626892ace8553c",
+        "d16_i2_F-MC64": "758261539b7f6c4e7144b4bbcf806956868e274ee75ff91a89fa1e743bf0a9c2",
+        "d09_i1_F-RQMC64": "e8f0fa80497ca2418b2a83fb4e0cd3cb98eee9888d37be25f96456b5f760a163",
+        "d09_i2_F-RQMC64": "abb317037ec258dd970273da31938d76b8e0614a09534a597af93651d57827be",
+        "d12_i1_F-RQMC64": "80cbe48f6376b7341e2b2e5414c5d6c6437a6e07625b82baaf6567e0d6b46298",
+        "d12_i2_F-RQMC64": "50490fb06a86f449a59079ac13ae4864e606f1bdd33eaef86cfcc0ef6c40ec28",
+        "d13_i1_F-RQMC64": "c95619e8c29110b5aa64fcdfc5bbe87749115f28f94067289b17c00ebe7360a3",
+        "d13_i2_F-RQMC64": "fa4e8d3f8512011713dd07f389106353e3bc6016cc0e6eaaf0f6286eed2cd466",
+        "d16_i1_F-RQMC64": "84707a211218f1fdc39fc60b8a33b1c71fbf4f825fcf02f063bcadea8d9615c1",
+        "d16_i2_F-RQMC64": "ac560be5d2ae75d64abe745bfaf8f5eadce4d1acca7b03169847a3e0eba3f58e",
+        "d09_i1_F-RQMC64-PCA": "9f6da64a9b83be4a23874160ecbc4412466a92b4771746a6969ab289aeb86f5b",
+        "d09_i2_F-RQMC64-PCA": "5027e85e80460ec3a0536717f43a10a3eeec07c3ed4116637af1205163789e92",
+        "d12_i1_F-RQMC64-PCA": "a3ca7738886f0ddb1c8d60d9d73c4bf7f2f3741b20cae4094df630395ba6683c",
+        "d12_i2_F-RQMC64-PCA": "fc584556b06a8b820a2e660128c41a6e8edd5eed58234e8f699f547e43b68c45",
+        "d13_i1_F-RQMC64-PCA": "72d7f45ee518503d3b32af9ee2b918ab8b72d8f4ea7f3952c8d0efa84371d2a6",
+        "d13_i2_F-RQMC64-PCA": "420a104eda3c137d1f9a1ee5b2061fe9d2f82dca8e0695695c70bc7d572b5cfd",
+        "d16_i1_F-RQMC64-PCA": "7f1be1a7f0da55bb7ac2233844ae93d86ffd0b12a3449ca64578f56bd4b07dcf",
+        "d16_i2_F-RQMC64-PCA": "0f7e1bbbb8cd4df81f89bc886445c480857bc7be85b89507ed2a202b971e898b"
+      },
+      "cases": [
+        [
+          9,
+          1,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          9,
+          1,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          9,
+          1,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          9,
+          1,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          9,
+          1,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          9,
+          1,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          9,
+          1,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          9,
+          1,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          9,
+          1,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          9,
+          1,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          9,
+          1,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          9,
+          2,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          9,
+          2,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          9,
+          2,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          9,
+          2,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          12,
+          1,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          12,
+          1,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          12,
+          1,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          12,
+          1,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          12,
+          2,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          12,
+          2,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          12,
+          2,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          12,
+          2,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          13,
+          1,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          13,
+          1,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          13,
+          1,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          13,
+          1,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          13,
+          2,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          13,
+          2,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          13,
+          2,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          13,
+          2,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          16,
+          1,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          16,
+          1,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          16,
+          1,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          16,
+          1,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "MC50",
+          0
+        ],
+        [
+          16,
+          2,
+          "F",
+          "MC50",
+          400
+        ],
+        [
+          16,
+          2,
+          "F",
+          "MC50",
+          1000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "MC50",
+          2000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "MC50",
+          3000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "MC50",
+          4000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "CF",
+          400
+        ],
+        [
+          16,
+          2,
+          "F",
+          "CF",
+          1000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "CF",
+          2000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "CF",
+          3000
+        ],
+        [
+          16,
+          2,
+          "F",
+          "CF",
+          4000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          9,
+          1,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          9,
+          1,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          9,
+          1,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          9,
+          1,
+          "P",
+          "CF",
+          4000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          9,
+          2,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          9,
+          2,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          9,
+          2,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          9,
+          2,
+          "P",
+          "CF",
+          4000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          12,
+          1,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          12,
+          1,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          12,
+          1,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          12,
+          1,
+          "P",
+          "CF",
+          4000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          12,
+          2,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          12,
+          2,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          12,
+          2,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          12,
+          2,
+          "P",
+          "CF",
+          4000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          13,
+          1,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          13,
+          1,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          13,
+          1,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          13,
+          1,
+          "P",
+          "CF",
+          4000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          13,
+          2,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          13,
+          2,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          13,
+          2,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          13,
+          2,
+          "P",
+          "CF",
+          4000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          16,
+          1,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          16,
+          1,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          16,
+          1,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          16,
+          1,
+          "P",
+          "CF",
+          4000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "MC50",
+          0
+        ],
+        [
+          16,
+          2,
+          "P",
+          "MC50",
+          400
+        ],
+        [
+          16,
+          2,
+          "P",
+          "MC50",
+          1000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "MC50",
+          2000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "MC50",
+          3000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "MC50",
+          4000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "CF",
+          400
+        ],
+        [
+          16,
+          2,
+          "P",
+          "CF",
+          1000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "CF",
+          2000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "CF",
+          3000
+        ],
+        [
+          16,
+          2,
+          "P",
+          "CF",
+          4000
+        ]
+      ],
+      "reps": 200,
+      "block_size": 1000
+    },
+    "meta": {
+      "commit": "bca124516e671e8ad9fb5b1fdfa4aae703c281dd",
+      "hashes": {
+        "REPO/src/univ_dense.py": "8f8cd04e6fda6ad4853673ec3db714c364e77470961d9f56a8b7013b82d986ba",
+        "REPO/src/univ_formula.py": "73934cba0e12dbcc27715cb0b57596c2fd72bbbf24afdcad86f9640c6a68042c",
+        "REPO/src/univ_theory.py": "5dcb30e3d2d778d68930a1a4d2da7ee3ad41a67190350d62e5fb687eea6d3a58",
+        "REPO/src/mnist_run.py": "88435c0f2c54226a5027a39194bc13e1ebd5a0b8b07ae41e65beee926bb18c59",
+        "REPO/src/digits.py": "5b000d0ecc83aafd54b1fb57814a71e85530511da82fe3c537187b1f87f3e172",
+        "REPO/results/mnist/univ_dense/individuals.csv": "673377a638eb18959374d1239fc18ffcba8b791814d0022ab1d80de6b12ebe36",
+        "REPO/configs/mnist/draw_hashes.json": "2a08ce768375ccbfe2d8732e01b55b1fe4a9f2d460471ae8240e8a2268788a16",
+        "DATA/MNIST/raw/train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+        "DATA/MNIST/raw/train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c",
+        "DATA/MNIST/raw/t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+        "DATA/MNIST/raw/t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6",
+        "experiments/d2.py": "7c8eaaa41ec4f26e1144d429fe38f1e463871535ad79d508fda511a0e7903a03",
+        "experiments/jobs.py": "3ad2a7c0f5f6bac176d152060f3ac7f364e6884216e55f06bfbae3b6fd2d2575",
+        "experiments/run_diag.py": "e85328ad71bf73424f88a833f70fb0b71f8bdca3b9649fdfb9bdbf9284ea489b",
+        "experiments/run_main.py": "2c49ddbab3edf3f982125172f59ccd2d9198cb64558fdf7e39deb0a4584ffe6c",
+        "experiments/pilot_cdf.py": "77fa8c1b24e57bb2af09347ce26a62be4889a279e89a7249abdba8923c57d810"
+      },
+      "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "LIB/libscipy_openblas64_-4b78795a.so",
+          "version": "0.3.34.237.2",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "LIB/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "LIB/libscipy_openblas-5f890258.so",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor"
+    }
+  },
+  "redaction": "Original fingerprint and input digests retained for provenance. Paths normalized. Do not use this copy to resume."
+}

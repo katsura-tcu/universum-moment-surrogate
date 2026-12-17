@@ -1,0 +1,727 @@
+{
+  "start": "2026-12-15T04:44:24+09:00",
+  "load": [
+    9.89794921875,
+    13.82568359375,
+    10.36279296875
+  ],
+  "cpu": [
+    4
+  ],
+  "meta": {
+    "commit": "bca124516e671e8ad9fb5b1fdfa4aae703c281dd",
+    "hashes": {
+      "REPO/src/univ_dense.py": "8f8cd04e6fda6ad4853673ec3db714c364e77470961d9f56a8b7013b82d986ba",
+      "REPO/src/univ_formula.py": "73934cba0e12dbcc27715cb0b57596c2fd72bbbf24afdcad86f9640c6a68042c",
+      "REPO/src/univ_theory.py": "5dcb30e3d2d778d68930a1a4d2da7ee3ad41a67190350d62e5fb687eea6d3a58",
+      "REPO/src/mnist_run.py": "88435c0f2c54226a5027a39194bc13e1ebd5a0b8b07ae41e65beee926bb18c59",
+      "REPO/src/digits.py": "5b000d0ecc83aafd54b1fb57814a71e85530511da82fe3c537187b1f87f3e172",
+      "REPO/results/mnist/univ_dense/individuals.csv": "673377a638eb18959374d1239fc18ffcba8b791814d0022ab1d80de6b12ebe36",
+      "REPO/configs/mnist/draw_hashes.json": "2a08ce768375ccbfe2d8732e01b55b1fe4a9f2d460471ae8240e8a2268788a16",
+      "DATA/MNIST/raw/train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+      "DATA/MNIST/raw/train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c",
+      "DATA/MNIST/raw/t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+      "DATA/MNIST/raw/t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6",
+      "experiments/d2.py": "7c8eaaa41ec4f26e1144d429fe38f1e463871535ad79d508fda511a0e7903a03",
+      "experiments/run_timing.py": "2e7f42523b963aaf1848e6945fc7cae03b5a53d5362335f0ea33e09e07e66a5e",
+      "experiments/run_main.py": "2c49ddbab3edf3f982125172f59ccd2d9198cb64558fdf7e39deb0a4584ffe6c",
+      "experiments/jobs.py": "3ad2a7c0f5f6bac176d152060f3ac7f364e6884216e55f06bfbae3b6fd2d2575",
+      "experiments/pilot_cdf.py": "77fa8c1b24e57bb2af09347ce26a62be4889a279e89a7249abdba8923c57d810"
+    },
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "pools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "LIB/libscipy_openblas64_-4b78795a.so",
+        "version": "0.3.34.237.2",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "LIB/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "LIB/libscipy_openblas-5f890258.so",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor"
+  },
+  "warm": 20,
+  "width": 200,
+  "blocks": 5,
+  "draw": 7,
+  "init": 1,
+  "cells": {
+    "SUP": {
+      "setup_ns": 2250961,
+      "seed": null,
+      "warm": {
+        "total_ns": 2903787,
+        "aux_ns": null
+      },
+      "raw": [
+        {
+          "total_ns": 24481698,
+          "aux_ns": null
+        },
+        {
+          "total_ns": 25842077,
+          "aux_ns": null
+        },
+        {
+          "total_ns": 25855126,
+          "aux_ns": null
+        },
+        {
+          "total_ns": 25786594,
+          "aux_ns": null
+        },
+        {
+          "total_ns": 25872922,
+          "aux_ns": null
+        }
+      ],
+      "aux": null,
+      "total": {
+        "median_ms": 0.12921038499999998,
+        "min_ms": 0.12240849000000001,
+        "max_ms": 0.12936461
+      }
+    },
+    "P-MC50": {
+      "setup_ns": 3304897,
+      "seed": 900021,
+      "warm": {
+        "total_ns": 12602487,
+        "aux_ns": 9825578
+      },
+      "raw": [
+        {
+          "total_ns": 107264870,
+          "aux_ns": 86404313
+        },
+        {
+          "total_ns": 112077491,
+          "aux_ns": 87795830
+        },
+        {
+          "total_ns": 107505435,
+          "aux_ns": 86363365
+        },
+        {
+          "total_ns": 107257608,
+          "aux_ns": 86193495
+        },
+        {
+          "total_ns": 107491949,
+          "aux_ns": 86332800
+        }
+      ],
+      "aux": {
+        "median_ms": 0.431816825,
+        "min_ms": 0.430967475,
+        "max_ms": 0.43897915000000004
+      },
+      "total": {
+        "median_ms": 0.537459745,
+        "min_ms": 0.5362880400000001,
+        "max_ms": 0.560387455
+      }
+    },
+    "P-CF": {
+      "setup_ns": 3182827,
+      "seed": null,
+      "warm": {
+        "total_ns": 10604765,
+        "aux_ns": 7941746
+      },
+      "raw": [
+        {
+          "total_ns": 93759256,
+          "aux_ns": 71980160
+        },
+        {
+          "total_ns": 93540251,
+          "aux_ns": 71491790
+        },
+        {
+          "total_ns": 93848552,
+          "aux_ns": 71056247
+        },
+        {
+          "total_ns": 93752918,
+          "aux_ns": 71946271
+        },
+        {
+          "total_ns": 93624833,
+          "aux_ns": 71880706
+        }
+      ],
+      "aux": {
+        "median_ms": 0.35940353,
+        "min_ms": 0.355281235,
+        "max_ms": 0.35990079999999997
+      },
+      "total": {
+        "median_ms": 0.46876459000000004,
+        "min_ms": 0.467701255,
+        "max_ms": 0.46924276000000004
+      }
+    },
+    "P-HC": {
+      "setup_ns": 2781349,
+      "seed": null,
+      "warm": {
+        "total_ns": 30358793,
+        "aux_ns": 27788476
+      },
+      "raw": [
+        {
+          "total_ns": 293235630,
+          "aux_ns": 270219839
+        },
+        {
+          "total_ns": 291792413,
+          "aux_ns": 268816293
+        },
+        {
+          "total_ns": 303228691,
+          "aux_ns": 280260528
+        },
+        {
+          "total_ns": 309346092,
+          "aux_ns": 286670716
+        },
+        {
+          "total_ns": 315419340,
+          "aux_ns": 292731422
+        }
+      ],
+      "aux": {
+        "median_ms": 1.40130264,
+        "min_ms": 1.3440814650000001,
+        "max_ms": 1.4636571100000002
+      },
+      "total": {
+        "median_ms": 1.5161434550000001,
+        "min_ms": 1.458962065,
+        "max_ms": 1.5770967
+      }
+    },
+    "P-MC64": {
+      "setup_ns": 3054597,
+      "seed": [
+        20261215,
+        5,
+        7,
+        1,
+        0,
+        4
+      ],
+      "warm": {
+        "total_ns": 13237344,
+        "aux_ns": 10978305
+      },
+      "raw": [
+        {
+          "total_ns": 129487347,
+          "aux_ns": 108859004
+        },
+        {
+          "total_ns": 129530396,
+          "aux_ns": 109012299
+        },
+        {
+          "total_ns": 129740666,
+          "aux_ns": 109139418
+        },
+        {
+          "total_ns": 129625956,
+          "aux_ns": 109066602
+        },
+        {
+          "total_ns": 129882026,
+          "aux_ns": 109385730
+        }
+      ],
+      "aux": {
+        "median_ms": 0.54533301,
+        "min_ms": 0.5442950200000001,
+        "max_ms": 0.54692865
+      },
+      "total": {
+        "median_ms": 0.64812978,
+        "min_ms": 0.647436735,
+        "max_ms": 0.64941013
+      }
+    },
+    "P-RQMC64": {
+      "setup_ns": 3007408,
+      "seed": [
+        20261215,
+        5,
+        7,
+        1,
+        0,
+        5
+      ],
+      "warm": {
+        "total_ns": 264857240,
+        "aux_ns": 262161831
+      },
+      "raw": [
+        {
+          "total_ns": 2588965378,
+          "aux_ns": 2560106691
+        },
+        {
+          "total_ns": 2593001280,
+          "aux_ns": 2563895717
+        },
+        {
+          "total_ns": 2590010067,
+          "aux_ns": 2561159168
+        },
+        {
+          "total_ns": 2584894458,
+          "aux_ns": 2556143026
+        },
+        {
+          "total_ns": 2586506538,
+          "aux_ns": 2557647329
+        }
+      ],
+      "aux": {
+        "median_ms": 12.800533455,
+        "min_ms": 12.78071513,
+        "max_ms": 12.819478585
+      },
+      "total": {
+        "median_ms": 12.94482689,
+        "min_ms": 12.924472289999999,
+        "max_ms": 12.9650064
+      }
+    },
+    "F-MC50": {
+      "setup_ns": 3459986,
+      "seed": 900121,
+      "warm": {
+        "total_ns": 23229683,
+        "aux_ns": 20518975
+      },
+      "raw": [
+        {
+          "total_ns": 185628688,
+          "aux_ns": 163632298
+        },
+        {
+          "total_ns": 185485954,
+          "aux_ns": 163474425
+        },
+        {
+          "total_ns": 185456190,
+          "aux_ns": 163425795
+        },
+        {
+          "total_ns": 184960289,
+          "aux_ns": 163140176
+        },
+        {
+          "total_ns": 184961624,
+          "aux_ns": 163121904
+        }
+      ],
+      "aux": {
+        "median_ms": 0.8171289749999999,
+        "min_ms": 0.81560952,
+        "max_ms": 0.8181614899999999
+      },
+      "total": {
+        "median_ms": 0.92728095,
+        "min_ms": 0.9248014449999999,
+        "max_ms": 0.9281434399999999
+      }
+    },
+    "F-CF": {
+      "setup_ns": 10769795,
+      "seed": null,
+      "warm": {
+        "total_ns": 31110749,
+        "aux_ns": 28803002
+      },
+      "raw": [
+        {
+          "total_ns": 302256645,
+          "aux_ns": 280248761
+        },
+        {
+          "total_ns": 301432084,
+          "aux_ns": 279649951
+        },
+        {
+          "total_ns": 300500867,
+          "aux_ns": 278777508
+        },
+        {
+          "total_ns": 302167056,
+          "aux_ns": 280205454
+        },
+        {
+          "total_ns": 302091426,
+          "aux_ns": 280273742
+        }
+      ],
+      "aux": {
+        "median_ms": 1.40102727,
+        "min_ms": 1.3938875400000001,
+        "max_ms": 1.40136871
+      },
+      "total": {
+        "median_ms": 1.5104571299999998,
+        "min_ms": 1.502504335,
+        "max_ms": 1.5112832250000001
+      }
+    },
+    "F-HC": {
+      "setup_ns": 8716404,
+      "seed": null,
+      "warm": {
+        "total_ns": 50845807,
+        "aux_ns": 48491478
+      },
+      "raw": [
+        {
+          "total_ns": 501865980,
+          "aux_ns": 478254864
+        },
+        {
+          "total_ns": 495817119,
+          "aux_ns": 472404554
+        },
+        {
+          "total_ns": 496290278,
+          "aux_ns": 472855159
+        },
+        {
+          "total_ns": 497412677,
+          "aux_ns": 473982847
+        },
+        {
+          "total_ns": 496297078,
+          "aux_ns": 472994676
+        }
+      ],
+      "aux": {
+        "median_ms": 2.36497338,
+        "min_ms": 2.36202277,
+        "max_ms": 2.39127432
+      },
+      "total": {
+        "median_ms": 2.48148539,
+        "min_ms": 2.4790855950000004,
+        "max_ms": 2.5093299
+      }
+    },
+    "F-MC64": {
+      "setup_ns": 3036657,
+      "seed": [
+        20261215,
+        5,
+        7,
+        1,
+        1,
+        4
+      ],
+      "warm": {
+        "total_ns": 23333002,
+        "aux_ns": 21207609
+      },
+      "raw": [
+        {
+          "total_ns": 231804001,
+          "aux_ns": 210972017
+        },
+        {
+          "total_ns": 231956322,
+          "aux_ns": 211027735
+        },
+        {
+          "total_ns": 231934965,
+          "aux_ns": 211029108
+        },
+        {
+          "total_ns": 231086072,
+          "aux_ns": 210309972
+        },
+        {
+          "total_ns": 231505902,
+          "aux_ns": 210646348
+        }
+      ],
+      "aux": {
+        "median_ms": 1.054860085,
+        "min_ms": 1.0515498600000002,
+        "max_ms": 1.05514554
+      },
+      "total": {
+        "median_ms": 1.159020005,
+        "min_ms": 1.1554303600000002,
+        "max_ms": 1.15978161
+      }
+    },
+    "F-RQMC64": {
+      "setup_ns": 3036978,
+      "seed": [
+        20261215,
+        5,
+        7,
+        1,
+        1,
+        5
+      ],
+      "warm": {
+        "total_ns": 343468041,
+        "aux_ns": 340865068
+      },
+      "raw": [
+        {
+          "total_ns": 3409121652,
+          "aux_ns": 3380001827
+        },
+        {
+          "total_ns": 3403814501,
+          "aux_ns": 3374739351
+        },
+        {
+          "total_ns": 3401909076,
+          "aux_ns": 3373485705
+        },
+        {
+          "total_ns": 3396192991,
+          "aux_ns": 3367071133
+        },
+        {
+          "total_ns": 3396915889,
+          "aux_ns": 3367670205
+        }
+      ],
+      "aux": {
+        "median_ms": 16.867428524999998,
+        "min_ms": 16.835355664999998,
+        "max_ms": 16.900009135
+      },
+      "total": {
+        "median_ms": 17.00954538,
+        "min_ms": 16.980964954999997,
+        "max_ms": 17.04560826
+      }
+    },
+    "F-RQMC64-PCA": {
+      "setup_ns": 44181125,
+      "seed": [
+        20261215,
+        5,
+        7,
+        1,
+        1,
+        6
+      ],
+      "warm": {
+        "total_ns": 271240424,
+        "aux_ns": 268713204
+      },
+      "raw": [
+        {
+          "total_ns": 2682808699,
+          "aux_ns": 2653604883
+        },
+        {
+          "total_ns": 2680702154,
+          "aux_ns": 2652015394
+        },
+        {
+          "total_ns": 2682402095,
+          "aux_ns": 2653067205
+        },
+        {
+          "total_ns": 2680115471,
+          "aux_ns": 2650991298
+        },
+        {
+          "total_ns": 2681804935,
+          "aux_ns": 2652658899
+        }
+      ],
+      "aux": {
+        "median_ms": 13.263294494999998,
+        "min_ms": 13.25495649,
+        "max_ms": 13.268024415
+      },
+      "total": {
+        "median_ms": 13.409024675000001,
+        "min_ms": 13.400577355000001,
+        "max_ms": 13.414043495
+      }
+    }
+  },
+  "order": [
+    [
+      "SUP",
+      "P-MC50",
+      "P-CF",
+      "P-HC",
+      "P-MC64",
+      "P-RQMC64",
+      "F-MC50",
+      "F-CF",
+      "F-HC",
+      "F-MC64",
+      "F-RQMC64",
+      "F-RQMC64-PCA"
+    ],
+    [
+      "P-MC50",
+      "P-CF",
+      "P-HC",
+      "P-MC64",
+      "P-RQMC64",
+      "F-MC50",
+      "F-CF",
+      "F-HC",
+      "F-MC64",
+      "F-RQMC64",
+      "F-RQMC64-PCA",
+      "SUP"
+    ],
+    [
+      "P-CF",
+      "P-HC",
+      "P-MC64",
+      "P-RQMC64",
+      "F-MC50",
+      "F-CF",
+      "F-HC",
+      "F-MC64",
+      "F-RQMC64",
+      "F-RQMC64-PCA",
+      "SUP",
+      "P-MC50"
+    ],
+    [
+      "P-HC",
+      "P-MC64",
+      "P-RQMC64",
+      "F-MC50",
+      "F-CF",
+      "F-HC",
+      "F-MC64",
+      "F-RQMC64",
+      "F-RQMC64-PCA",
+      "SUP",
+      "P-MC50",
+      "P-CF"
+    ],
+    [
+      "P-MC64",
+      "P-RQMC64",
+      "F-MC50",
+      "F-CF",
+      "F-HC",
+      "F-MC64",
+      "F-RQMC64",
+      "F-RQMC64-PCA",
+      "SUP",
+      "P-MC50",
+      "P-CF",
+      "P-HC"
+    ]
+  ],
+  "calibration": {
+    "P": {
+      "steps": 4000,
+      "setup_ns": 3091607,
+      "accepted_total_ns": 2134820525,
+      "rejected_step_ns": null,
+      "budget_ns": null,
+      "wall_including_backup_ns": 2157176732,
+      "missing": null,
+      "seed": 900021
+    },
+    "F": {
+      "steps": 4000,
+      "setup_ns": 3094846,
+      "accepted_total_ns": 3364758828,
+      "rejected_step_ns": null,
+      "budget_ns": null,
+      "wall_including_backup_ns": 3389129931,
+      "missing": null,
+      "seed": 900121
+    }
+  },
+  "fixed": {
+    "P": {
+      "warm_ns": 11904696,
+      "block_ns": [
+        114792313,
+        114442085,
+        114453895,
+        114589125,
+        114597834
+      ],
+      "window_ns": 114589125,
+      "seed": [
+        20261215,
+        6,
+        7,
+        1,
+        0,
+        1
+      ]
+    },
+    "F": {
+      "warm_ns": 28730738,
+      "block_ns": [
+        284248299,
+        284122850,
+        284082830,
+        283826200,
+        284339416
+      ],
+      "window_ns": 284122850,
+      "seed": [
+        20261215,
+        6,
+        7,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "complete": true,
+  "end": "2026-12-15T04:45:26+09:00",
+  "end_load": [
+    4.6103515625,
+    11.58203125,
+    9.80615234375
+  ],
+  "total_s": 61.497212647
+}

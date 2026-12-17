@@ -1,0 +1,10 @@
+\label{tab:sim-seeds}
+ & Small, seed 90818 & Large, same seed & Large, seed 90819\\\midrule
+Loss gap & $-0.00096 \pm 0.00055$ & $-0.00078 \pm 0.00014$ & $-0.00052 \pm 0.00013$\\
+Gradient cosine & $0.9073 \pm 0.0049$ & $0.9149 \pm 0.0010$ & $0.9133 \pm 0.0009$\\
+CNN, Gaussian error & $0.896 \pm 0.053$ & $0.713 \pm 0.045$ & $0.718 \pm 0.031$\\
+\end{table}
+original estimate \(-0.000516\)
+original full-gradient cosine at this checkpoint was 0.915
+original large-sample estimate was
+\(0.778\pm0.032\)

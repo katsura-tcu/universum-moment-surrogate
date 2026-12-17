@@ -1,0 +1,65 @@
+Environment evidence for the offline audit and replay (2026-12-15 JST)
+"Not recorded" marks an item that the available records do not establish.
+
+[1] Original runs and timing records
+EXP = original experiment tree. REPO = local reproduction snapshot.
+EXP/results/mnist/pixsweep/config.json specifies float32. The CPU release path uses float32 model
+parameters, labeled batches and noise updates, and float64 for the internal CF calculations.
+Full contemporaneous OS, package, hardware and BLAS records across ALL original fits: not recorded.
+EXP/results/bridge/{main,pix,formula,formula_more}/config.json record torch 2.12.0+cu130.
+formula and formula_more name NVIDIA GeForce RTX 5090. main/pix/formula record TF32 and
+cuDNN deterministic = true. REPO/src/bridge_formula.py configure() sets PyTorch intra/inter-op
+threads to 1, matmul and cuDNN TF32 true, and cuDNN deterministic true. This setting alone
+does not establish global deterministic mode or exact replay on CPU. Weight arithmetic uses
+PyTorch's ordinary float tensors on this path. Per-operation dtype and driver across all fits: not recorded.
+Separate timing only, REPO/results/timing/wallclock_results.json and timing_37/environment.txt
+(2026-11-30): Ubuntu 24.04.5 LTS, Linux 7.0.0-42-generic x86_64, Ryzen 9 9950X3D,
+CPU 6, Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, single thread BLAS/OpenMP,
+OpenBLAS 0.3.34.237.2 (NumPy) and 0.3.31.dev (SciPy); CNN timings recorded on RTX 5090,
+torch 2.12.0+cu130, CUDA 13.0. These measurements are separate from the revision.
+REPO/requirements.txt and README specify the reference reproduction environment, including
+pandas 3.1.1, Matplotlib 3.11.2, scikit-learn 1.9.1, threadpoolctl 3.8.0, torch 2.12.0
+and torchvision 0.27.0 (cu130 for GPU). README identifies Matplotlib 3.10.8 for the old CNN figure.
+
+[2] Revision run records (experiments/{main,diag,budget,diag_budget}/manifest.json, timing_v2.json,
+d3_timing.json, verification/README.md)
+Linux CPU, AMD Ryzen 9 9950X3D 16-Core Processor, CPython 3.12.3, GCC 13.3.0,
+NumPy 2.5.5, SciPy 1.18.1, scikit-learn 1.9.1, OpenBLAS pthreads 0.3.34.237.2 and
+0.3.31.dev, libgomp, all reported pools 1 thread per worker. Kernel version in run manifests,
+contemporaneous torch/torchvision, CUDA and complete freeze: not recorded. These calculations used CPU.
+Fixed updates: 16 workers. Timing and budget runs: single thread pinned to logical CPU 4.
+Float32 model and sampled SGD, float64 CF/HC internals. Fixed-weight diagnostics,
+matrix and directional checks use float64. No guarantee of stable endpoints on other BLAS builds.
+Windows are wall-clock dependent. Exact replay of budget step counts is not expected.
+
+[3] Current venv measured for M, in the existing local installation
+Ubuntu 24.04.5 LTS / Linux-7.0.0-44-generic-x86_64-with-glibc2.39
+CPU: AMD Ryzen 9 9950X3D 16-Core Processor
+Python: 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]
+numpy 2.5.5, scipy 1.18.1, scikit-learn 1.9.1, pandas 3.1.1, matplotlib 3.11.2, threadpoolctl 3.8.0, torch 2.12.0+cu130, torchvision 0.27.0+cu130
+PyTorch CUDA build 13.0, available True, GPU NVIDIA GeForce RTX 5090
+cuDNN 92700, torch default dtype torch.float32
+Before any project configure(): deterministic algorithms False,
+cuDNN deterministic False, benchmark False.
+M replay uses NumPy CPU. Thread variables: OMP_NUM_THREADS=1, OPENBLAS_NUM_THREADS=1, MKL_NUM_THREADS=1, BLIS_NUM_THREADS=1
+openblas 0.3.34.237.2 / 1 thread(s) / libscipy_openblas64_-4b78795a.so
+openmp version unreported / 1 thread(s) / libgomp-e985bcbb.so.1.0.0
+openmp version unreported / 1 thread(s) / libgomp.so.1
+openblas 0.3.31.dev / 1 thread(s) / libscipy_openblas-5f890258.so
+requirements-frozen.txt enumerates 52 installed distributions (name==version, including local build
+tags). The installer, drivers, system libraries, fonts and wheel file hashes are separate.
+No clean installation or CUDA training was attempted.
+
+[4] Streams and pairing
+Validation split 1730. NumPy stratified draw seed 1729+100*(draw-1), nested 100 uses +2.
+main d7..26 × init i=1,2; initialize(i); order i+40; MC50 P i+20 and F i+120.
+NumPy default_rng / PCG64 for these streams; train_test_split uses its own integer random_state.
+MC50 generation order is retained in blocks of 20 steps. No training noise draws for CF.
+Bridge pilot d1..6; confirmation d7..24 × i=1..3. PyTorch training order 31000+100*d+i and
+noise 41000+100*d+i (REPO/results/bridge/formula_more/seeds.csv). Paired initialization ID i.
+Revision d2.stream uses PCG64 with [20261215, domain ID, draw, i, law ID, method ID, ...].
+See d2.py DOMAINS, METHODS, stream. Training, evaluation, diagnostic repetitions and calibration
+are separated. MC64 and RQMC64 share the factor, with fresh scrambled 30-bit Sobol 2**6
+points per update for RQMC64. P pixel order, F centered sample order, PCA sensitivity only.
+Diagnostic draws 12,13,16,9 from default_rng(20261215), 2 initializations. S16 seeds 90818/90819;
+same-seed small and large blocks share prefixes. New checks 4788231/4788232/4788233.

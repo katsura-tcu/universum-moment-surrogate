@@ -1,0 +1,10 @@
+{
+  "started": 480,
+  "total": 480,
+  "verified_old": 200,
+  "sum_train_curves_s": 10411.425276414608,
+  "wall_s": 654.3791040870128,
+  "workers_requested": 16,
+  "end": "2026-12-15T04:37:57+09:00",
+  "fingerprint": "7aaf357eaea84b9abff279257c33ce31555b367c21507a9e1be38b9ea2161a8e"
+}
